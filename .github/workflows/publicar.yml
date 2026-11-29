@@ -1,8 +1,11 @@
-# Publicação no GitHub Pages — SOMENTE MANUAL (Actions → Publicar → Run workflow).
-# Nada é publicado em push. O job falha se testes, validação estrita ou build falharem.
+# Publicação no GitHub Pages.
+# Push na main publica sozinho (basta aprovar e mergear). O disparo manual continua:
+# Actions → Publicar → digite PUBLICAR. O job falha se testes, validação ou build falharem.
 name: Publicar
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
     inputs:
       confirmar:
@@ -20,7 +23,7 @@ concurrency:
 
 jobs:
   build:
-    if: ${{ github.event.inputs.confirmar == 'PUBLICAR' }}
+    if: ${{ github.event_name == 'push' || github.event.inputs.confirmar == 'PUBLICAR' }}
     runs-on: ubuntu-latest
     env:
       # URL pública: variável SITE_URL do repositório ou o padrão do GitHub Pages.
