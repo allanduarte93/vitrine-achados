@@ -98,7 +98,7 @@
       return '<article class="card com-foto">' + linkFoto +
         '<div class="card-corpo"><span class="card-cat">' + escapar(p.categoria) + '</span><h3><a href="' + escapar(p.url) + '">' + escapar(p.nome) + "</a></h3>" +
         (p.marca ? '<span class="card-marca">' + escapar(p.marca) + "</span>" : "") +
-        (p.preco && p.precoEm ? '<span class="card-preco"><strong>' + p.preco.toLocaleString("pt-BR", { style: "currency", currency: "BRL" }) + "</strong>consultado em " + new Date(p.precoEm).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", timeZone: "America/Sao_Paulo" }) + "</span>" : "") +
+        (p.preco && p.precoEm ? '<span class="card-preco"><strong>' + (p.precoRotulo === "a-partir-de" ? "a partir de " : "") + p.preco.toLocaleString("pt-BR", { style: "currency", currency: "BRL" }) + "</strong>" + (p.precoRotulo === "a-partir-de" ? "o preço pode mudar · consultado em " + new Date(p.precoEm).toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit", year: "numeric", timeZone: "America/Sao_Paulo" }) : "consultado em " + new Date(p.precoEm).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", timeZone: "America/Sao_Paulo" })) + "</span>" : "") +
         '<p class="card-loja">' + (unica ? loja(unica) + "<span>compra concluída na loja</span>" : (p.ofertas || []).map(loja).join("")) + "</p>" + acao + "</div></article>";
     };
     fetch(new URL("busca.json", raiz)).then(function (r) { return r.json(); }).then(function (dados) {

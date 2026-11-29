@@ -67,8 +67,7 @@ test("build público: nenhum card, busca ou página de produto sem imagem", () =
   const saida = mkdtempSync(join(tmpdir(), "vitrine-sem-foto-"));
   process.env.SOMENTE_CONFIRMADOS = "1";
   try {
-    const r = build({ catalogoPath: "data/catalogo.json", saida, agora: new Date("2026-11-22T12:00:00-03:00") });
-    assert.ok(r.omitidosSemFoto.length >= 1);
+    const r = build({ catalogoPath: "data/catalogo.json", saida, agora: new Date("2026-11-29T12:00:00-03:00") });
     const arquivos = [];
     const varrer = (d) => readdirSync(d, { withFileTypes: true }).forEach((e) => (e.isDirectory() ? varrer(join(d, e.name)) : e.name.endsWith(".html") && arquivos.push(join(d, e.name))));
     varrer(saida);
@@ -92,9 +91,11 @@ test("build público: nenhum card, busca ou página de produto sem imagem", () =
       assert.equal(existsSync(join(saida, "produto", p.id, "index.html")), false, p.id);
       assert.doesNotMatch(html, new RegExp(`/produto/${p.id}/`));
     }
-    assert.equal(existsSync(join(saida, "produto", "amazon-b0cp31qs6r", "index.html")), false);
-    assert.equal(existsSync(join(saida, "produto", "amazon-b0cfpl6cfy", "index.html")), false);
-    assert.equal(existsSync(join(saida, "produto", "amazon-b0dd1kd5jp", "index.html")), false);
+    assert.equal(existsSync(join(saida, "produto", "amazon-b0cp31qs6r", "index.html")), true);
+    assert.equal(existsSync(join(saida, "produto", "amazon-b0cfpl6cfy", "index.html")), true);
+    assert.equal(existsSync(join(saida, "produto", "amazon-b0dd1kd5jp", "index.html")), false, "airfryer sem equivalente no ML continua fora");
+    assert.match(readFileSync(join(saida, "index.html"), "utf8"), /Presentes de Natal/);
+    assert.match(readFileSync(join(saida, "index.html"), "utf8"), /a partir de/);
   } finally {
     delete process.env.SOMENTE_CONFIRMADOS;
     rmSync(saida, { recursive: true, force: true });

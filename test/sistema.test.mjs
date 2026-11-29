@@ -446,9 +446,10 @@ test("catálogo real do Cowork: ofertas preservadas, preço só dentro da valida
       assert.equal(/Como Associado da Amazon, ganhamos com compras qualificadas/.test(pag.split("<footer")[0]), temAmazon, "declaração da Amazon junto aos botões da Amazon (e só neles)");
     }
     const idA17 = catalogo.produtos.find((p) => /Galaxy A17/.test(p.nome)).id;
-    assert.equal(existsSync(join(saida, "produto", idA17, "index.html")), false, "Galaxy A17 sem foto não tem página");
-    assert.ok(!busca.some((p) => p.id === idA17));
-    assert.doesNotMatch(html, /R\$\s?1\.?349/, "preço não confirmado não aparece");
+    assert.equal(existsSync(join(saida, "produto", idA17, "index.html")), true, "Galaxy A17 com foto tem página");
+    assert.match(readFileSync(join(saida, "produto", idA17, "index.html"), "utf8"), /MLA96868779849_102025-R\.webp/);
+    assert.ok(busca.some((p) => p.id === idA17 && p.imagem));
+    assert.doesNotMatch(html, /R\$\s?1\.?349/, "preço antigo não confirmado não aparece");
     rmSync(saida, { recursive: true, force: true });
     build({ catalogoPath: "data/catalogo.json", saida, agora: new Date("2026-10-22T12:00:00-03:00") });
     const vencido = JSON.parse(readFileSync(join(saida, "busca.json"), "utf8")).produtos;
@@ -620,6 +621,7 @@ test("checagem de links não gera clique de afiliado na Amazon", () => {
   assert.doesNotMatch(u, /tag=|linkId|linkCode/);
   assert.equal(urlParaChecagem("shopee", "https://s.shopee.com.br/x"), "https://s.shopee.com.br/x");
   assert.equal(urlParaChecagem("mercadolivre", "https://meli.la/1ovr4L1", "MLB18932156"), "https://www.mercadolivre.com.br/p/MLB18932156", "ML: checagem sem abrir o link de afiliado");
+  assert.equal(urlParaChecagem("mercadolivre", "https://meli.la/2RNopbb", "MLBU5640012725"), "https://www.mercadolivre.com.br/up/MLBU5640012725");
   assert.equal(urlParaChecagem("mercadolivre", "https://meli.la/1ovr4L1"), "https://meli.la/1ovr4L1");
   assert.equal(classificar("mercadolivre", "https://www.mercadolivre.com.br/captcha/wall/logged?go_url=x", 200).ok, null, "captcha do ML é inconclusivo");
 });

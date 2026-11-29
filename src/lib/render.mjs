@@ -18,6 +18,16 @@ export const esc = (s) =>
 const brl = (n) => n.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 const dataHora = (iso) =>
   new Date(iso).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", timeZone: "America/Sao_Paulo" });
+const dataCurta = (iso) =>
+  new Date(iso).toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit", year: "numeric", timeZone: "America/Sao_Paulo" });
+const htmlPreco = (o, { forte = true } = {}) => {
+  if (!o.estado?.mostrarPreco) return "";
+  const ref = o.estado.referencia || o.precoRotulo === "a-partir-de";
+  const valor = `${ref ? "a partir de " : ""}${brl(o.preco)}`;
+  const quando = ref ? dataCurta(o.precoColetadoEm) : dataHora(o.precoColetadoEm);
+  const nota = ref ? `o preço pode mudar · consultado em ${quando}` : `consultado em ${quando}`;
+  return forte ? `<strong>${valor}</strong><small>${esc(nota)}</small>` : `${valor} · ${nota}`;
+};
 
 export const AVISO_CURTO = "Links de afiliado: podemos receber comissão por compras feitas por eles, sem custo extra para você.";
 export const AVISO_AMAZON = "Como Associado da Amazon, ganhamos com compras qualificadas.";
@@ -218,7 +228,7 @@ export const cardProduto = (p, ativas) => {
     <span class="card-cat">${esc(p.categoria)}</span>
     <h3><a href="${detalhe}">${esc(p.nome)}</a></h3>
     ${p.marca ? `<span class="card-marca">${esc(p.marca)}</span>` : ""}
-    ${menor ? `<span class="card-preco"><strong>${brl(menor.preco)}</strong>${ativas.length > 1 ? "menor preço consultado · " : ""}consultado em ${esc(dataHora(menor.precoColetadoEm))}</span>` : ""}
+    ${menor ? `<span class="card-preco">${htmlPreco(menor)}</span>` : ""}
     <p class="card-loja">${unica ? `${marcaLoja(unica.loja)}<span>compra concluída na loja</span>` : `${ativas.map((o) => marcaLoja(o.loja)).join("")}`}</p>
     ${acao}
     ${unica ? `<a class="card-detalhes" href="${detalhe}">Detalhes do produto</a>` : ""}
@@ -260,11 +270,13 @@ export const cardDestaqueHome = (p, ativas, guia) => {
   if (!temFoto(p)) return "";
   const detalhe = `/produto/${p.id}/`;
   const pontos = (p.pontosChave || []).slice(0, 2);
+  const menor = menorPrecoExibido(ativas);
   return `<article class="card card-bf com-foto" data-produto="${esc(p.id)}">
   ${ancoraFoto(p, ativas, detalhe, imagemProduto(p, 40, { compacto: true }))}
   <div class="card-corpo">
     <span class="card-cat">${esc(p.categoria)}</span>
     <h3><a href="${detalhe}">${esc(p.nomeCurto || p.nome)}</a></h3>
+    ${menor ? `<span class="card-preco">${htmlPreco(menor)}</span>` : ""}
     ${pontos.length ? `<ul class="card-pontos">${pontos.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
     ${ativas.map((o) => botaoOferta(o, p.id, { classe: "btn-prim btn-loja", dados: " data-destaque-home" })).join("")}
     ${guia ? `<a class="card-detalhes" href="/guias/${esc(guia.slug)}/">Ler o guia antes de comprar</a>` : `<a class="card-detalhes" href="${detalhe}">Detalhes do produto</a>`}
@@ -401,7 +413,7 @@ ${secaoCompara}
   const conteudoComercial = `
 <section class="hero hero-compacto"><div class="container hero-grade">
   <div>
-    <h1>Achados conferidos. <em>Você compra direto na loja.</em></h1>
+    <h1>Presentes de Natal conferidos. <em>Você compra direto na loja.</em></h1>
     <p class="hero-sub">Produtos ${listaHero} com link oficial verificado${comFoto ? ", fotos autorizadas" : ""} e o essencial de cada anúncio. A ${esc(config.nomeSite)} recomenda; pagamento e entrega são feitos pela loja.</p>
     <div class="hero-acoes">
       <a class="btn btn-prim" href="${destaquesHome?.itens?.length ? "#t-bf" : comFotoItens.length ? "#t-destaques" : "#t-categorias"}">Ver os achados ${icone("seta", { tamanho: 18 })}</a>
@@ -420,7 +432,8 @@ ${secaoCompara}
 </div></section>
 
 ${destaquesHome?.itens?.length ? `<section class="secao secao-bf" aria-labelledby="t-bf"><div class="container">
-  <div class="secao-cab"><div><p class="bf-quando">${esc(destaquesHome.quando || "27 de novembro de 2026")}</p><h2 id="t-bf">${esc(destaquesHome.titulo)}</h2><p>${esc(destaquesHome.texto)}</p></div>${guias.some((g) => g.slug === "black-friday-2026-produtos-para-ficar-de-olho") ? `<a class="btn btn-sec" href="/guias/black-friday-2026-produtos-para-ficar-de-olho/">Ler o guia ${icone("seta", { tamanho: 18 })}</a>` : ""}</div>
+  <div class="secao-cab"><div><p class="bf-quando">${esc(destaquesHome.quando || "")}</p><h2 id="t-bf">${esc(destaquesHome.titulo)}</h2><p>${esc(destaquesHome.texto)}</p></div></div>
+  ${(destaquesHome.guias || []).length ? `<ul class="natal-guias">${destaquesHome.guias.map((g) => `<li><a class="btn btn-sec" href="/guias/${esc(g.slug)}/">${esc(g.rotulo)} ${icone("seta", { tamanho: 16 })}</a></li>`).join("")}</ul>` : ""}
   <div class="grade-prod grade-bf">${destaquesHome.itens.map(({ p, ativas, guia }) => cardDestaqueHome(p, ativas, guia)).join("")}</div>
   <p class="aviso-botoes">${esc(AVISO_CURTO)}${destaquesHome.itens.some(({ ativas }) => ativas.some((o) => o.loja === "amazon")) ? ` ${esc(declaracaoAmazon(config))}` : ""}</p>
 </div></section>` : ""}
@@ -544,7 +557,7 @@ export const paginaProduto = ({ config, p, ativas, inativas, relacionados, guias
   const linhas = ativas
     .map((o) => {
       const preco = o.estado.mostrarPreco
-        ? `<strong>${brl(o.preco)}</strong><small>consultado em ${esc(dataHora(o.precoColetadoEm))} — pode mudar</small>`
+        ? htmlPreco(o)
         : `<span class="sem-preco">Preço, frete e prazo na página da loja</span>`;
       const destaque = menor !== null && o.preco === menor ? `<span class="tag-menor">Menor preço consultado</span>` : "";
       return `<li class="oferta oferta-${o.loja}">

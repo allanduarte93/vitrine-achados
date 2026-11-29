@@ -591,7 +591,9 @@ a.cat:hover { transform: none; box-shadow: var(--sombra); border-color: #d6dae6;
 .guia-atalho .aviso-botoes { margin: 12px 0 0; }
 @media (max-width: 520px) { .guia-atalho .btn { width: 100%; justify-content: center; } }
 
-/* Destaques de Black Friday no topo da home */
+/* Faixa de destaques da home (Natal 2026) */
+.natal-guias { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0 0 18px; padding: 0; }
+.natal-guias .btn { margin: 0; }
 .secao-bf { background: #14215a; color: #e7ebff; padding-top: 28px; padding-bottom: 36px; }
 .secao-bf h2 { color: #fff; }
 .secao-bf .secao-cab p { color: #d5dcf5; }

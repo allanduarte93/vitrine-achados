@@ -194,7 +194,7 @@ export const build = ({ catalogoPath = "data/catalogo.json", saida = "dist", con
       ...(p.prioritario ? { prioritario: true } : {}),
       preco: comPreco.length ? Math.min(...comPreco.map((o) => o.preco)) : null,
       // Preço só com a data da consulta (mesma regra das páginas).
-      ...(comPreco.length ? { precoEm: comPreco.reduce((a, b) => (b.preco < a.preco ? b : a)).precoColetadoEm } : {}),
+      ...(comPreco.length ? (() => { const m = comPreco.reduce((a, b) => (b.preco < a.preco ? b : a)); return { precoEm: m.precoColetadoEm, ...(m.estado.referencia ? { precoRotulo: "a-partir-de" } : {}) }; })() : {}),
       url: `${base}/produto/${p.id}/`,
       imagem: p.imagem,
       ...(Number.isInteger(p.imagemLargura) ? { imagemLargura: p.imagemLargura } : {}),
