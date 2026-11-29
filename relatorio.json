@@ -1,11 +1,12 @@
 {
-  "data": "2026-11-22T00:02:52.751Z",
+  "data": "2026-11-29T01:36:42.717Z",
   "site": "https://allanduarte93.github.io/vitrine-achados",
   "paginas": [
     {
       "pagina": "/",
       "viewport": "desktop",
-      "cards": 17,
+      "cards": 11,
+      "cardsSemImg": 0,
       "destaquesSemFoto": 0,
       "fotos": 11,
       "faixa": true,
@@ -14,7 +15,11 @@
     },
     {
       "pagina": "celular-samsung-galaxy-a17-com-ia-256gb-8gb-ram-cam-de-50mp-tela-de-6-7-nfc-ip54",
-      "foto": null,
+      "foto": {
+        "src": "https://http2.mlstatic.com/D_Q_NP_889169-MLA96868779849_102025-R.webp",
+        "ok": true,
+        "w": 70
+      },
       "botoes": [
         "mercadolivre"
       ]
@@ -33,9 +38,9 @@
     {
       "pagina": "locao-hidratante-corporal-sem-perfume-com-ceramidas-essenciais-e-acido-hialuroni",
       "foto": {
-        "src": "https://http2.mlstatic.com/D_Q_NP_2X_744669-MLA110746875502_052026-AB.webp",
+        "src": "https://http2.mlstatic.com/D_Q_NP_930930-MLA118355221530_102026-R.webp",
         "ok": true,
-        "w": 448
+        "w": 70
       },
       "botoes": [
         "mercadolivre"
@@ -50,13 +55,6 @@
       },
       "botoes": [
         "mercadolivre"
-      ]
-    },
-    {
-      "pagina": "amazon-b0dvk166sv",
-      "foto": null,
-      "botoes": [
-        "amazon"
       ]
     },
     {
@@ -159,6 +157,17 @@
       ]
     },
     {
+      "pagina": "controle-dualsense-branco-ps5",
+      "foto": {
+        "src": "https://http2.mlstatic.com/D_Q_NP_948051-MLA119960877876_112026-R.webp",
+        "ok": true,
+        "w": 70
+      },
+      "botoes": [
+        "mercadolivre"
+      ]
+    },
+    {
       "pagina": "cortador-mondial-super-groom-6-bg-04-sem-fio-mondial",
       "foto": {
         "src": "https://http2.mlstatic.com/D_Q_NP_2X_828888-MLA98664329930_112025-AB.webp",
@@ -189,20 +198,6 @@
       },
       "botoes": [
         "mercadolivre"
-      ]
-    },
-    {
-      "pagina": "amazon-b09b8vgcr8",
-      "foto": null,
-      "botoes": [
-        "amazon"
-      ]
-    },
-    {
-      "pagina": "amazon-b09xjl4b9h",
-      "foto": null,
-      "botoes": [
-        "amazon"
       ]
     },
     {
@@ -255,6 +250,17 @@
         "src": "https://http2.mlstatic.com/D_Q_NP_2X_673950-MLA99394598783_112025-AB.webp",
         "ok": true,
         "w": 448
+      },
+      "botoes": [
+        "mercadolivre"
+      ]
+    },
+    {
+      "pagina": "havaianas-top-liso",
+      "foto": {
+        "src": "https://http2.mlstatic.com/D_Q_NP_788344-MLA117824570746_102026-R.webp",
+        "ok": true,
+        "w": 70
       },
       "botoes": [
         "mercadolivre"
@@ -328,16 +334,24 @@
     },
     {
       "pagina": "amazon-b0cp31qs6r",
-      "foto": null,
+      "foto": {
+        "src": "https://http2.mlstatic.com/D_Q_NP_914935-MLA99908788727_112025-R.webp",
+        "ok": true,
+        "w": 70
+      },
       "botoes": [
-        "amazon"
+        "mercadolivre"
       ]
     },
     {
       "pagina": "amazon-b0cfpl6cfy",
-      "foto": null,
+      "foto": {
+        "src": "https://http2.mlstatic.com/D_Q_NP_722238-MLA99937748883_112025-R.webp",
+        "ok": true,
+        "w": 70
+      },
       "botoes": [
-        "amazon"
+        "mercadolivre"
       ]
     },
     {
@@ -441,16 +455,46 @@
     },
     {
       "pagina": "amazon-b07h113tpq",
-      "foto": null,
+      "foto": {
+        "src": "https://http2.mlstatic.com/D_Q_NP_775128-MLA120018457362_112026-R.webp",
+        "ok": true,
+        "w": 70
+      },
       "botoes": [
-        "amazon"
+        "mercadolivre"
       ]
     },
     {
-      "pagina": "amazon-b072mk7bn2",
-      "foto": null,
+      "pagina": "lattafa-yara-tous-edp-100ml",
+      "foto": {
+        "src": "https://http2.mlstatic.com/D_Q_NP_631657-MLU75597051920_042024-R.webp",
+        "ok": true,
+        "w": 70
+      },
       "botoes": [
-        "amazon"
+        "mercadolivre"
+      ]
+    },
+    {
+      "pagina": "lego-classic-maleta-criativa-10713",
+      "foto": {
+        "src": "https://http2.mlstatic.com/D_Q_NP_678645-MLA99447823800_112025-R.webp",
+        "ok": true,
+        "w": 70
+      },
+      "botoes": [
+        "mercadolivre"
+      ]
+    },
+    {
+      "pagina": "lego-creator-31134-onibus-espacial",
+      "foto": {
+        "src": "https://http2.mlstatic.com/D_Q_NP_902000-MLA99475406048_112025-R.webp",
+        "ok": true,
+        "w": 70
+      },
+      "botoes": [
+        "mercadolivre"
       ]
     },
     {
@@ -462,13 +506,6 @@
       },
       "botoes": [
         "mercadolivre"
-      ]
-    },
-    {
-      "pagina": "amazon-b074l9l5kz",
-      "foto": null,
-      "botoes": [
-        "amazon"
       ]
     },
     {
@@ -488,6 +525,17 @@
         "src": "https://http2.mlstatic.com/D_Q_NP_2X_909317-MLA109629044634_042026-AB.webp",
         "ok": true,
         "w": 448
+      },
+      "botoes": [
+        "mercadolivre"
+      ]
+    },
+    {
+      "pagina": "o-boticario-egeo-bomb-black",
+      "foto": {
+        "src": "https://http2.mlstatic.com/D_Q_NP_725580-MLA84545221476_052025-R.webp",
+        "ok": true,
+        "w": 70
       },
       "botoes": [
         "mercadolivre"
@@ -593,13 +641,6 @@
       ]
     },
     {
-      "pagina": "amazon-b0dd1kd5jp",
-      "foto": null,
-      "botoes": [
-        "amazon"
-      ]
-    },
-    {
       "pagina": "proteina-max-titanium-whey-pro-concetrado-em-po-sabor-morango-x-1kg-max-titanium",
       "foto": {
         "src": "https://http2.mlstatic.com/D_Q_NP_2X_608162-MLA112813208483_062026-AB.webp",
@@ -608,13 +649,6 @@
       },
       "botoes": [
         "mercadolivre"
-      ]
-    },
-    {
-      "pagina": "amazon-b0cdj4l7cz",
-      "foto": null,
-      "botoes": [
-        "amazon"
       ]
     },
     {
@@ -645,6 +679,39 @@
         "src": "https://http2.mlstatic.com/D_Q_NP_2X_742671-MLU78597786812_082024-AB.webp",
         "ok": true,
         "w": 448
+      },
+      "botoes": [
+        "mercadolivre"
+      ]
+    },
+    {
+      "pagina": "stanley-quick-flip-710ml-branco-polar",
+      "foto": {
+        "src": "https://http2.mlstatic.com/D_Q_NP_699984-MLA119782608699_102026-R.webp",
+        "ok": true,
+        "w": 70
+      },
+      "botoes": [
+        "mercadolivre"
+      ]
+    },
+    {
+      "pagina": "stanley-quick-flip-710ml-preto",
+      "foto": {
+        "src": "https://http2.mlstatic.com/D_Q_NP_744777-MLA118142201652_102026-R.webp",
+        "ok": true,
+        "w": 70
+      },
+      "botoes": [
+        "mercadolivre"
+      ]
+    },
+    {
+      "pagina": "tenis-olympikus-corre-4",
+      "foto": {
+        "src": "https://http2.mlstatic.com/D_Q_NP_699183-MLB120144180071_102026-R-tenis-olympikus-corre-4.webp",
+        "ok": true,
+        "w": 70
       },
       "botoes": [
         "mercadolivre"
@@ -730,7 +797,8 @@
     {
       "pagina": "/",
       "viewport": "celular",
-      "cards": 17,
+      "cards": 11,
+      "cardsSemImg": 0,
       "destaquesSemFoto": 0,
       "fotos": 11,
       "faixa": true,
@@ -745,17 +813,17 @@
     "porta-temperos-giratorio-inox-com-16-potes-de-vidro-solar"
   ],
   "botaoCelular": {
-    "paginas": 85,
-    "comBotao": 85,
-    "yMin": 477,
-    "yMax": 613
+    "paginas": 89,
+    "comBotao": 89,
+    "yMin": 465,
+    "yMax": 666
   },
   "falhas": [
     "desktop: jornada — busca \"hidratante\" achou 1",
     "celular: jornada — busca \"hidratante\" achou 1"
   ],
   "resumo": {
-    "produtos": 69,
-    "comFotoNoIndice": 58
+    "produtos": 71,
+    "comFotoNoIndice": 71
   }
 }
