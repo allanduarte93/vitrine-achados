@@ -26,7 +26,7 @@ const DOMINIO = { amazon: /(^|\.)amazon\.com\.br$/, mercadolivre: /(^|\.)mercado
 // Padrões de página de produto e de destinos ruins, por loja.
 export const PRODUTO = {
   amazon: /\/(dp|gp\/product)\/[A-Z0-9]{10}/i,
-  mercadolivre: /(\/p\/MLB\d+|MLB-?\d+)/i,
+  mercadolivre: /(\/p\/MLB\d+|\/up\/MLBU\d+|MLB-?\d+)/i,
   shopee: /(-i\.\d+\.\d+|\/(product|opaanlp)\/\d+\/\d+)/i,
 };
 // Página social do programa "Afiliados e Criadores" do ML: o produto vem cifrado em `ref`,
@@ -104,7 +104,9 @@ export const avaliarEstoque = (loja, { status = 0, corpo = "" } = {}) => {
  */
 export const urlParaChecagem = (loja, url, identificador = "") => {
   if (loja === "mercadolivre") {
-    const id = String(identificador || "").toUpperCase().replace(/^MLB-?/, "");
+    const bruto = String(identificador || "").toUpperCase();
+    if (/^MLBU\d+$/.test(bruto)) return `https://www.mercadolivre.com.br/up/${bruto}`;
+    const id = bruto.replace(/^MLB-?/, "");
     return /^\d+$/.test(id) ? `https://www.mercadolivre.com.br/p/MLB${id}` : url;
   }
   if (loja !== "amazon") return url;

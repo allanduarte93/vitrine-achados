@@ -29,7 +29,7 @@ const CAMPOS_PRODUTO = new Set([
 ]);
 const CAMPOS_OFERTA = new Set([
   "loja", "url", "linkVerificado", "verificadoEm", "verificadoPor", "preco",
-  "precoColetadoEm", "identificador", "titulo", "disponibilidade",
+  "precoColetadoEm", "precoRotulo", "identificador", "titulo", "disponibilidade",
 ]);
 // Disponibilidade conferida na página do produto (sem link de afiliado). Só estes estados
 // tiram a oferta das recomendações; "nao-verificado" (captcha/bloqueio) nunca vale como disponível
@@ -61,15 +61,19 @@ export const estadoOferta = (oferta, config, agora = new Date()) => {
   }
   if (!ativa) return { ativa: false, motivo, mostrarPreco: false };
 
-  const horas = config.precoValidadeHoras ?? 24;
+  const referencia = oferta.precoRotulo === "a-partir-de";
+  // "a partir de" mostra a consulta por até 40 dias, sempre com a data e o aviso de que muda.
+  // Preço sem esse rótulo continua valendo só por precoValidadeHoras.
+  const horas = referencia ? 24 * 40 : (config.precoValidadeHoras ?? 24);
+  const coletado = new Date(oferta.precoColetadoEm);
   const mostrarPreco =
     oferta.loja !== "amazon" &&
     typeof oferta.preco === "number" &&
     oferta.preco > 0 &&
     isDate(oferta.precoColetadoEm) &&
-    (agora - new Date(oferta.precoColetadoEm)) / 36e5 <= horas &&
-    new Date(oferta.precoColetadoEm) <= agora;
-  return { ativa: true, mostrarPreco };
+    (agora - coletado) / 36e5 <= horas &&
+    coletado <= agora;
+  return { ativa: true, mostrarPreco, referencia: mostrarPreco && referencia };
 };
 
 export const ofertasAtivas = (produto, config, agora) =>

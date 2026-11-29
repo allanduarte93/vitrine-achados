@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-11-21",
+  "atualizadoEm": "2026-11-28",
   "regra": "Foto só aparece com autorizacao 'autorizada', ou 'condicional' com a loja da condição confirmada em config.afiliados.programasConfirmados (na prévia local, condicional também aparece). A url precisa ser a mesma do catálogo e a identificação precisa bater com a oferta do produto.",
   "produtos": {
     "conjunto-fitness-feminino-legging-top-academia-suplex-zero-transparencia": {
@@ -161,15 +161,15 @@
       "loja": "mercadolivre",
       "identificacao": "MLB21361292",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB21361292",
-      "variacao": "produto de catálogo do ML (/p/): modelo e variação fixados pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_744669-MLA110746875502_052026-AB.webp",
-      "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
+      "variacao": "CeraVe loção hidratante, frasco de 473 ml",
+      "url": "https://http2.mlstatic.com/D_Q_NP_930930-MLA118355221530_102026-R.webp",
+      "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
       "autorizacao": "condicional",
       "condicao": {
         "loja": "mercadolivre",
         "motivo": "Válida enquanto o Mercado Livre estiver ativo no site (programa confirmado por escrito em 21/10/2026)"
       },
-      "evidencia": "Resposta oficial no caso 490066167 (atendente Joyce, Atenção ao Cliente, 21/10/2026): site próprio e busca orgânica permitidos; imagens oficiais permitidas quando vêm das ferramentas oficiais (Gerador de Links, Barra de Afiliados ou Central de Afiliados), sem alteração, sem logomarca do ML e com aviso de publicidade. Foto exibida pela Central de Afiliados no cartão do mesmo produto (MLB21361292), conferida em 21/10/2026 (docs/solicitacoes-suporte.md)"
+      "evidencia": "Foto do catálogo MLB21361292 informada pelo titular em 28/11/2026, no mesmo CDN http2.mlstatic.com das fotos já publicadas a partir da Central de Afiliados. Hotlink, arquivo não copiado para o repositório. Autorização de imagens oficiais no caso 490066167."
     },
     "creatina-growth-supplements-monohidratada-em-po-sem-sabor-x-250g-growth-suppleme": {
       "loja": "mercadolivre",
@@ -231,12 +231,15 @@
       "loja": "mercadolivre",
       "identificacao": "MLB54982411",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB54982411",
-      "variacao": "produto de catálogo do ML (/p/): modelo e variação fixados pela página",
-      "url": null,
-      "fonte": null,
-      "autorizacao": "pendente",
-      "condicao": null,
-      "evidencia": "Resposta oficial no caso 490066167 (atendente Joyce, Atenção ao Cliente, 21/10/2026): imagens oficiais permitidas quando vêm das ferramentas oficiais, sem alteração. O produto não apareceu com foto na Central nem na lista de afiliados em 21/10/2026. Em 22/11/2026 a API pública GET /products/MLB54982411 respondeu 401 (authorization value not present) e a página do catálogo pediu verificação de conta: sem URL oficial para hotlink. Enquanto não houver foto, o produto fica fora da vitrine."
+      "variacao": "Galaxy A17, 256 GB, 8 GB de RAM, cor azul",
+      "url": "https://http2.mlstatic.com/D_Q_NP_889169-MLA96868779849_102025-R.webp",
+      "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
+      "autorizacao": "condicional",
+      "condicao": {
+        "loja": "mercadolivre",
+        "motivo": "Válida enquanto o Mercado Livre estiver ativo no site (programa confirmado por escrito em 21/10/2026)"
+      },
+      "evidencia": "Foto do catálogo MLB54982411 informada pelo titular em 28/11/2026, no mesmo CDN http2.mlstatic.com das fotos já publicadas a partir da Central de Afiliados. Hotlink, arquivo não copiado para o repositório. Autorização de imagens oficiais no caso 490066167."
     },
     "fone-de-ouvido-headphone-dapon-h02d-bluetooth-5-1-over-ear-22h-preto-dapon": {
       "loja": "mercadolivre",
@@ -325,15 +328,18 @@
       "evidencia": "Políticas do Programa de Associados: fotos só pela Creators API / API de Divulgação (exige 10 vendas qualificadas em 30 dias), sem cache; SiteStripe da conta só oferece link de texto. Consulta ao Suporte ao Associado (20/10/2026) e pedidos de licença aos fabricantes sem resposta (docs/imagens.md). Em 22/11/2026 não havia credencial da Creators API: o produto sai da vitrine em vez de aparecer sem foto."
     },
     "amazon-b07h113tpq": {
-      "loja": "amazon",
-      "identificacao": "B07H113TPQ",
-      "anuncio": "https://www.amazon.com.br/dp/B07H113TPQ",
-      "variacao": "ASIN fixa o modelo e a variação",
-      "url": null,
-      "fonte": null,
-      "autorizacao": "pendente",
-      "condicao": null,
-      "evidencia": "Políticas do Programa de Associados: fotos só pela Creators API / API de Divulgação (exige 10 vendas qualificadas em 30 dias), sem cache; SiteStripe da conta só oferece link de texto. Consulta ao Suporte ao Associado (20/10/2026) e pedidos de licença aos fabricantes sem resposta (docs/imagens.md). Em 22/11/2026 não havia credencial da Creators API: o produto sai da vitrine em vez de aparecer sem foto."
+      "loja": "mercadolivre",
+      "identificacao": "MLB26080271",
+      "anuncio": "https://www.mercadolivre.com.br/p/MLB26080271",
+      "variacao": "Elseve Óleo Extraordinário, frasco de 100 ml",
+      "url": "https://http2.mlstatic.com/D_Q_NP_775128-MLA120018457362_112026-R.webp",
+      "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
+      "autorizacao": "condicional",
+      "condicao": {
+        "loja": "mercadolivre",
+        "motivo": "Válida enquanto o Mercado Livre estiver ativo no site (programa confirmado por escrito em 21/10/2026)"
+      },
+      "evidencia": "Foto do catálogo MLB26080271 informada pelo titular em 28/11/2026, no mesmo CDN http2.mlstatic.com das fotos já publicadas a partir da Central de Afiliados. Hotlink, arquivo não copiado para o repositório. Autorização de imagens oficiais no caso 490066167."
     },
     "amazon-b0cdj4l7cz": {
       "loja": "amazon",
@@ -1091,26 +1097,32 @@
       "evidencia": "Resposta oficial no caso 490066167 (21/10/2026): imagens das ferramentas oficiais permitidas. Foto exibida pela Central de Afiliados para MLB57081243, conferida em 04/11/2026; o mesmo arquivo aparece na galeria do anúncio. Anúncio \"Novo\" e vendedor com termômetro nível 5 (verde) em 04/11/2026."
     },
     "amazon-b0cp31qs6r": {
-      "loja": "amazon",
-      "identificacao": "B0CP31QS6R",
-      "anuncio": "https://www.amazon.com.br/dp/B0CP31QS6R",
-      "variacao": "ASIN fixa o modelo e a variação",
-      "url": null,
-      "fonte": null,
-      "autorizacao": "pendente",
-      "condicao": null,
-      "evidencia": "Políticas do Programa de Associados: fotos só pela Creators API / API de Divulgação (exige 10 vendas qualificadas em 30 dias), sem cache; SiteStripe da conta só oferece link de texto. Estes três anúncios entraram em 21/11/2026 sem foto, no mesmo estado dos demais ASINs da Amazon (docs/imagens.md). Em 22/11/2026 não havia credencial da Creators API: o produto sai da vitrine em vez de aparecer sem foto."
+      "loja": "mercadolivre",
+      "identificacao": "MLB43995668",
+      "anuncio": "https://www.mercadolivre.com.br/p/MLB43995668",
+      "variacao": "Kindle 11ª geração, modelo 2024, 16 GB, cor Matcha verde-clara",
+      "url": "https://http2.mlstatic.com/D_Q_NP_914935-MLA99908788727_112025-R.webp",
+      "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
+      "autorizacao": "condicional",
+      "condicao": {
+        "loja": "mercadolivre",
+        "motivo": "Válida enquanto o Mercado Livre estiver ativo no site (programa confirmado por escrito em 21/10/2026)"
+      },
+      "evidencia": "Foto do catálogo MLB43995668 informada pelo titular em 28/11/2026, no mesmo CDN http2.mlstatic.com das fotos já publicadas a partir da Central de Afiliados. Hotlink, arquivo não copiado para o repositório. Autorização de imagens oficiais no caso 490066167."
     },
     "amazon-b0cfpl6cfy": {
-      "loja": "amazon",
-      "identificacao": "B0CFPL6CFY",
-      "anuncio": "https://www.amazon.com.br/dp/B0CFPL6CFY",
-      "variacao": "ASIN fixa o modelo e a variação",
-      "url": null,
-      "fonte": null,
-      "autorizacao": "pendente",
-      "condicao": null,
-      "evidencia": "Políticas do Programa de Associados: fotos só pela Creators API / API de Divulgação (exige 10 vendas qualificadas em 30 dias), sem cache; SiteStripe da conta só oferece link de texto. Estes três anúncios entraram em 21/11/2026 sem foto, no mesmo estado dos demais ASINs da Amazon (docs/imagens.md). Em 22/11/2026 não havia credencial da Creators API: o produto sai da vitrine em vez de aparecer sem foto."
+      "loja": "mercadolivre",
+      "identificacao": "MLB44031857",
+      "anuncio": "https://www.mercadolivre.com.br/p/MLB44031857",
+      "variacao": "Kindle Paperwhite 12ª geração, modelo 2024, 16 GB, cor preta",
+      "url": "https://http2.mlstatic.com/D_Q_NP_722238-MLA99937748883_112025-R.webp",
+      "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
+      "autorizacao": "condicional",
+      "condicao": {
+        "loja": "mercadolivre",
+        "motivo": "Válida enquanto o Mercado Livre estiver ativo no site (programa confirmado por escrito em 21/10/2026)"
+      },
+      "evidencia": "Foto do catálogo MLB44031857 informada pelo titular em 28/11/2026, no mesmo CDN http2.mlstatic.com das fotos já publicadas a partir da Central de Afiliados. Hotlink, arquivo não copiado para o repositório. Autorização de imagens oficiais no caso 490066167."
     },
     "amazon-b0dd1kd5jp": {
       "loja": "amazon",
@@ -1122,6 +1134,132 @@
       "autorizacao": "pendente",
       "condicao": null,
       "evidencia": "Políticas do Programa de Associados: fotos só pela Creators API / API de Divulgação (exige 10 vendas qualificadas em 30 dias), sem cache; SiteStripe da conta só oferece link de texto. Estes três anúncios entraram em 21/11/2026 sem foto, no mesmo estado dos demais ASINs da Amazon (docs/imagens.md). Em 22/11/2026 não havia credencial da Creators API: o produto sai da vitrine em vez de aparecer sem foto."
+    },
+    "o-boticario-egeo-bomb-black": {
+      "loja": "mercadolivre",
+      "identificacao": "MLB19325384",
+      "anuncio": "https://www.mercadolivre.com.br/p/MLB19325384",
+      "variacao": "Egeo Bomb Black, catálogo MLB19325384",
+      "url": "https://http2.mlstatic.com/D_Q_NP_725580-MLA84545221476_052025-R.webp",
+      "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
+      "autorizacao": "condicional",
+      "condicao": {
+        "loja": "mercadolivre",
+        "motivo": "Válida enquanto o Mercado Livre estiver ativo no site (programa confirmado por escrito em 21/10/2026)"
+      },
+      "evidencia": "Foto do catálogo MLB19325384 informada pelo titular em 28/11/2026, no mesmo CDN http2.mlstatic.com das fotos já publicadas a partir da Central de Afiliados. Hotlink, arquivo não copiado para o repositório. Autorização de imagens oficiais no caso 490066167."
+    },
+    "lattafa-yara-tous-edp-100ml": {
+      "loja": "mercadolivre",
+      "identificacao": "MLB25553004",
+      "anuncio": "https://www.mercadolivre.com.br/p/MLB25553004",
+      "variacao": "Yara Tous, eau de parfum, 100 ml",
+      "url": "https://http2.mlstatic.com/D_Q_NP_631657-MLU75597051920_042024-R.webp",
+      "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
+      "autorizacao": "condicional",
+      "condicao": {
+        "loja": "mercadolivre",
+        "motivo": "Válida enquanto o Mercado Livre estiver ativo no site (programa confirmado por escrito em 21/10/2026)"
+      },
+      "evidencia": "Foto do catálogo MLB25553004 informada pelo titular em 28/11/2026, no mesmo CDN http2.mlstatic.com das fotos já publicadas a partir da Central de Afiliados. Hotlink, arquivo não copiado para o repositório. Autorização de imagens oficiais no caso 490066167."
+    },
+    "stanley-quick-flip-710ml-preto": {
+      "loja": "mercadolivre",
+      "identificacao": "MLB47793257",
+      "anuncio": "https://www.mercadolivre.com.br/p/MLB47793257",
+      "variacao": "Quick Flip 710 ml, cor preta",
+      "url": "https://http2.mlstatic.com/D_Q_NP_744777-MLA118142201652_102026-R.webp",
+      "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
+      "autorizacao": "condicional",
+      "condicao": {
+        "loja": "mercadolivre",
+        "motivo": "Válida enquanto o Mercado Livre estiver ativo no site (programa confirmado por escrito em 21/10/2026)"
+      },
+      "evidencia": "Foto do catálogo MLB47793257 informada pelo titular em 28/11/2026, no mesmo CDN http2.mlstatic.com das fotos já publicadas a partir da Central de Afiliados. Hotlink, arquivo não copiado para o repositório. Autorização de imagens oficiais no caso 490066167."
+    },
+    "stanley-quick-flip-710ml-branco-polar": {
+      "loja": "mercadolivre",
+      "identificacao": "MLB24221867",
+      "anuncio": "https://www.mercadolivre.com.br/p/MLB24221867",
+      "variacao": "Quick Flip 710 ml, cor branco polar",
+      "url": "https://http2.mlstatic.com/D_Q_NP_699984-MLA119782608699_102026-R.webp",
+      "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
+      "autorizacao": "condicional",
+      "condicao": {
+        "loja": "mercadolivre",
+        "motivo": "Válida enquanto o Mercado Livre estiver ativo no site (programa confirmado por escrito em 21/10/2026)"
+      },
+      "evidencia": "Foto do catálogo MLB24221867 informada pelo titular em 28/11/2026, no mesmo CDN http2.mlstatic.com das fotos já publicadas a partir da Central de Afiliados. Hotlink, arquivo não copiado para o repositório. Autorização de imagens oficiais no caso 490066167."
+    },
+    "controle-dualsense-branco-ps5": {
+      "loja": "mercadolivre",
+      "identificacao": "MLB33997846",
+      "anuncio": "https://www.mercadolivre.com.br/p/MLB33997846",
+      "variacao": "DualSense branco para PlayStation 5",
+      "url": "https://http2.mlstatic.com/D_Q_NP_948051-MLA119960877876_112026-R.webp",
+      "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
+      "autorizacao": "condicional",
+      "condicao": {
+        "loja": "mercadolivre",
+        "motivo": "Válida enquanto o Mercado Livre estiver ativo no site (programa confirmado por escrito em 21/10/2026)"
+      },
+      "evidencia": "Foto do catálogo MLB33997846 informada pelo titular em 28/11/2026, no mesmo CDN http2.mlstatic.com das fotos já publicadas a partir da Central de Afiliados. Hotlink, arquivo não copiado para o repositório. Autorização de imagens oficiais no caso 490066167."
+    },
+    "lego-classic-maleta-criativa-10713": {
+      "loja": "mercadolivre",
+      "identificacao": "MLB17489277",
+      "anuncio": "https://www.mercadolivre.com.br/p/MLB17489277",
+      "variacao": "LEGO Classic 10713, 213 peças",
+      "url": "https://http2.mlstatic.com/D_Q_NP_678645-MLA99447823800_112025-R.webp",
+      "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
+      "autorizacao": "condicional",
+      "condicao": {
+        "loja": "mercadolivre",
+        "motivo": "Válida enquanto o Mercado Livre estiver ativo no site (programa confirmado por escrito em 21/10/2026)"
+      },
+      "evidencia": "Foto do catálogo MLB17489277 informada pelo titular em 28/11/2026, no mesmo CDN http2.mlstatic.com das fotos já publicadas a partir da Central de Afiliados. Hotlink, arquivo não copiado para o repositório. Autorização de imagens oficiais no caso 490066167."
+    },
+    "lego-creator-31134-onibus-espacial": {
+      "loja": "mercadolivre",
+      "identificacao": "MLB22621537",
+      "anuncio": "https://www.mercadolivre.com.br/p/MLB22621537",
+      "variacao": "LEGO Creator 31134, ônibus espacial",
+      "url": "https://http2.mlstatic.com/D_Q_NP_902000-MLA99475406048_112025-R.webp",
+      "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
+      "autorizacao": "condicional",
+      "condicao": {
+        "loja": "mercadolivre",
+        "motivo": "Válida enquanto o Mercado Livre estiver ativo no site (programa confirmado por escrito em 21/10/2026)"
+      },
+      "evidencia": "Foto do catálogo MLB22621537 informada pelo titular em 28/11/2026, no mesmo CDN http2.mlstatic.com das fotos já publicadas a partir da Central de Afiliados. Hotlink, arquivo não copiado para o repositório. Autorização de imagens oficiais no caso 490066167."
+    },
+    "havaianas-top-liso": {
+      "loja": "mercadolivre",
+      "identificacao": "MLB44924987",
+      "anuncio": "https://www.mercadolivre.com.br/p/MLB44924987",
+      "variacao": "Havaianas Top liso; numeração escolhida no anúncio",
+      "url": "https://http2.mlstatic.com/D_Q_NP_788344-MLA117824570746_102026-R.webp",
+      "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
+      "autorizacao": "condicional",
+      "condicao": {
+        "loja": "mercadolivre",
+        "motivo": "Válida enquanto o Mercado Livre estiver ativo no site (programa confirmado por escrito em 21/10/2026)"
+      },
+      "evidencia": "Foto do catálogo MLB44924987 informada pelo titular em 28/11/2026, no mesmo CDN http2.mlstatic.com das fotos já publicadas a partir da Central de Afiliados. Hotlink, arquivo não copiado para o repositório. Autorização de imagens oficiais no caso 490066167."
+    },
+    "tenis-olympikus-corre-4": {
+      "loja": "mercadolivre",
+      "identificacao": "MLBU5640012725",
+      "anuncio": "https://www.mercadolivre.com.br/up/MLBU5640012725",
+      "variacao": "Olympikus Corre 4; numeração e cor escolhidas na página",
+      "url": "https://http2.mlstatic.com/D_Q_NP_699183-MLB120144180071_102026-R-tenis-olympikus-corre-4.webp",
+      "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
+      "autorizacao": "condicional",
+      "condicao": {
+        "loja": "mercadolivre",
+        "motivo": "Válida enquanto o Mercado Livre estiver ativo no site (programa confirmado por escrito em 21/10/2026)"
+      },
+      "evidencia": "Foto do catálogo MLBU5640012725 informada pelo titular em 28/11/2026, no mesmo CDN http2.mlstatic.com das fotos já publicadas a partir da Central de Afiliados. Hotlink, arquivo não copiado para o repositório. Autorização de imagens oficiais no caso 490066167."
     }
   }
 }

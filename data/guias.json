@@ -9,7 +9,7 @@
       "resumo": "Kindle 16 GB verde ou Paperwhite 16 GB, modelo 2024: o que a ficha diz sobre tela, água, luz e bateria na hora de presentear.",
       "categoria": "Eletrônicos",
       "publicadoEm": "2026-11-21",
-      "atualizadoEm": "2026-11-21",
+      "atualizadoEm": "2026-11-28",
       "produtos": [
         "amazon-b0cp31qs6r",
         "amazon-b0cfpl6cfy"
@@ -22,7 +22,7 @@
         "black-friday-2026-presentes-por-perfil",
         "echo-dot-ou-fire-tv-stick"
       ],
-      "fonteFatos": "Fichas técnicas dos anúncios oficiais na Amazon.com.br, conferidas em 21/11/2026, e a nota da Amazon Brasil sobre a linha Kindle de 2024",
+      "fonteFatos": "Fichas técnicas do Kindle 16 GB verde e do Paperwhite 16 GB preto (modelo 2024) e os catálogos MLB43995668 e MLB44031857 no Mercado Livre, conferidos em 28/11/2026. Os botões desta página abrem esses anúncios.",
       "fontes": [
         {
           "titulo": "Amazon.com.br — Kindle 16 GB (modelo 2024), cor verde",
@@ -35,6 +35,14 @@
         {
           "titulo": "About Amazon Brasil — nova linha Kindle, 16 de outubro de 2024",
           "url": "https://www.aboutamazon.com.br/noticias/dispositivos/conheca-a-nova-linha-kindle-que-inclui-o-primeiro-kindle-colorido"
+        },
+        {
+          "titulo": "Mercado Livre — Kindle 16 GB 2024, Matcha verde-clara (MLB43995668)",
+          "url": "https://www.mercadolivre.com.br/p/MLB43995668"
+        },
+        {
+          "titulo": "Mercado Livre — Kindle Paperwhite 16 GB 2024, preto (MLB44031857)",
+          "url": "https://www.mercadolivre.com.br/p/MLB44031857"
         }
       ],
       "introducao": "Os dois leitores desta página são da geração anunciada em 2024 e guardam a mesma quantidade de arquivos: 16 GB. Um é o Kindle compacto, neste link na cor verde. O outro é o Paperwhite, neste link na cor preta, com tela maior. As fichas não tratam um como versão do outro. Elas mudam o tamanho da tela, o peso, a luz, a duração de bateria descrita e a menção à água. Este texto só organiza esses dados para quem vai dar de presente e quer evitar o modelo errado. O valor, o frete e o prazo ficam na página da loja.",
@@ -150,7 +158,7 @@
           "resposta": "Nenhum dos dois lista adaptador entre os itens da caixa. Os dois incluem cabo USB-C. No Paperwhite, a ficha diz que o adaptador de 9 W é vendido separadamente."
         }
       ],
-      "nota": "Números e funções saem das fichas técnicas dos anúncios da Amazon conferidos em 21/11/2026 e da nota da Amazon Brasil de 16/10/2024 sobre a linha. Confirme cor, armazenamento e preço na página da loja antes de comprar."
+      "nota": "Os números de tela, peso, água e bateria saem das fichas desses dois modelos. Os botões abrem os anúncios correspondentes no Mercado Livre. O preço pode mudar: o valor consultado em 28/11/2026 está na ficha de cada produto."
     },
     {
       "slug": "echo-dot-ou-fire-tv-stick",
@@ -1689,6 +1697,394 @@
           "resposta": "Sim, a página da linha sugere adicionar algumas gotas do óleo à máscara capilar, ao condicionador ou ao creme de pentear."
         }
       ]
+    },
+    {
+      "status": "aprovado",
+      "publicadoEm": "2026-11-28",
+      "atualizadoEm": "2026-11-28",
+      "fonteFatos": "Preços consultados nos anúncios do Mercado Livre em 28/11/2026. Podem mudar. As fichas descrevem o que o catálogo informa, sem nota de outros compradores.",
+      "slug": "presentes-amigo-secreto-ate-50-e-100",
+      "titulo": "Presentes de amigo secreto até R$ 50 e até R$ 100",
+      "tituloSeo": "Amigo secreto de Natal: ideias até R$ 50 e até R$ 100",
+      "resumo": "Seis ideias com preço consultado em 28/11/2026: chinelo, óleo capilar e creme abaixo de R$ 100, e o que passa ou não de R$ 50.",
+      "categoria": "Moda e Acessórios",
+      "produtos": [
+        "havaianas-top-liso",
+        "amazon-b07h113tpq",
+        "lego-creator-31134-onibus-espacial",
+        "locao-hidratante-corporal-sem-perfume-com-ceramidas-essenciais-e-acido-hialuroni",
+        "o-boticario-egeo-bomb-black",
+        "lego-classic-maleta-criativa-10713"
+      ],
+      "atalho": [
+        "havaianas-top-liso",
+        "amazon-b07h113tpq",
+        "lego-creator-31134-onibus-espacial"
+      ],
+      "relacionados": [
+        "melhores-perfumes-para-presente-de-natal",
+        "presentes-infantis-de-natal"
+      ],
+      "fontes": [
+        {
+          "titulo": "Mercado Livre — Havaianas Top liso (MLB44924987)",
+          "url": "https://www.mercadolivre.com.br/p/MLB44924987"
+        },
+        {
+          "titulo": "Mercado Livre — Elseve Óleo Extraordinário 100 ml (MLB26080271)",
+          "url": "https://www.mercadolivre.com.br/p/MLB26080271"
+        },
+        {
+          "titulo": "Mercado Livre — LEGO Creator 31134 (MLB22621537)",
+          "url": "https://www.mercadolivre.com.br/p/MLB22621537"
+        }
+      ],
+      "introducao": "Amigo secreto de Natal costuma ter um teto combinado antes do sorteio. Este guia separa seis produtos que estavam no Mercado Livre em 28/11/2026 em duas faixas: o que ficou até R$ 50 e o que ficou até R$ 100 naquela consulta. Não é uma lista de ofertas relâmpago. É um recorte para quem precisa decidir o presente sem abrir dez abas. O valor de cada item pode mudar no dia da compra, e o frete não entra nessa conta.",
+      "secoes": [
+        {
+          "titulo": "O que coube até R$ 50 na consulta de 28/11",
+          "produto": "havaianas-top-liso",
+          "paragrafos": [
+            "Dois itens desta página ficaram abaixo de R$ 50 na consulta de 28 de novembro de 2026. O chinelo Havaianas Top liso apareceu a partir de R$ 34,66. O óleo Elseve Óleo Extraordinário, no frasco de 100 ml, apareceu a partir de R$ 33,90. Os dois servem quando o grupo combinou um teto baixo e a pessoa presenteada não pediu um objeto específico.",
+            "O chinelo exige numeração. A página do catálogo junta tamanhos, então o valor de partida pode não ser o do número 39 ou 41. Abra o anúncio, escolha o pé e leia o total com o frete. O óleo não tem numeração: o que muda é o frasco. Confira se ainda é o de 100 ml e não um kit com máscara ou um tamanho menor da mesma linha."
+          ]
+        },
+        {
+          "titulo": "Entre R$ 50 e R$ 100",
+          "produto": "lego-creator-31134-onibus-espacial",
+          "paragrafos": [
+            "Na mesma data, quatro produtos ficaram acima de R$ 50 e abaixo de R$ 100. O LEGO Creator 31134, o ônibus espacial da linha 3 em 1, apareceu a partir de R$ 78,99. A loção CeraVe de 473 ml apareceu a partir de R$ 87,66. O perfume O Boticário Egeo Bomb Black apareceu a partir de R$ 97,90. A maleta LEGO Classic 10713, com 213 peças, apareceu a partir de R$ 94,90.",
+            "Essa faixa resolve o amigo secreto quando o teto é R$ 100 e o grupo aceita um presente único, não um kit. O LEGO 31134 foi o de valor mais baixo dos quatro nessa consulta. A maleta 10713 fica perto do teto. O Egeo também. Se o frete passar de alguns reais, o total pode cruzar R$ 100 mesmo com o produto abaixo disso. Some o frete na loja antes de cravar que cabe no limite."
+          ]
+        },
+        {
+          "titulo": "Como usar o teto sem se perder na variação",
+          "paragrafos": [
+            "Trate o número desta página como ponto de partida, não como o total que vai no cartão. Havaianas muda com o tamanho. Perfume e creme mudam se o vendedor troca a embalagem. LEGO muda se a caixa não for o set 10713 ou o 31134. O código do set, impresso na embalagem, é o que separa um conjunto de outro com nome parecido.",
+            "Para um sorteio com teto de R$ 50, fique no chinelo ou no óleo e confira o frete. Para um teto de R$ 100, os quatro itens do meio da lista cabiam na consulta, com menos folga no Egeo e na maleta. Os botões abrem o Mercado Livre. A Vitrine Achados não vende e não segura o preço."
+          ],
+          "lista": [
+            "Até R$ 50 na consulta: Havaianas Top liso e Elseve 100 ml",
+            "Até R$ 100 na consulta: LEGO 31134, CeraVe 473 ml, LEGO 10713 e Egeo Bomb Black",
+            "Frete não está somado",
+            "Preço consultado em 28/11/2026 e pode mudar"
+          ]
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "O frete entra no teto de R$ 50 ou R$ 100?",
+          "resposta": "Não nesta página. Os valores são o preço do produto consultado em 28/11/2026, sem frete. Some o frete do seu CEP na loja antes de decidir se cabe no combinado."
+        },
+        {
+          "pergunta": "Por que o chinelo pode sair mais caro do que R$ 34,66?",
+          "resposta": "Esse número é o ponto de partida do catálogo. A numeração e a cor escolhidas na página podem ter outro valor."
+        }
+      ],
+      "nota": "Links de afiliado do Mercado Livre: podemos receber comissão se você comprar, sem custo extra. Preços consultados em 28/11/2026 e sujeitos a mudança."
+    },
+    {
+      "status": "aprovado",
+      "publicadoEm": "2026-11-28",
+      "atualizadoEm": "2026-11-28",
+      "fonteFatos": "Preços consultados nos anúncios do Mercado Livre em 28/11/2026. Podem mudar. As fichas descrevem o que o catálogo informa, sem nota de outros compradores.",
+      "slug": "melhores-perfumes-para-presente-de-natal",
+      "titulo": "Perfumes para dar de presente no Natal",
+      "tituloSeo": "Perfumes para presente de Natal: Egeo Bomb Black e Yara Tous",
+      "resumo": "Dois frascos para presente de Natal, com o que cada anúncio informa e o preço consultado em 28/11/2026 no Mercado Livre.",
+      "categoria": "Beleza e Cuidados",
+      "produtos": [
+        "o-boticario-egeo-bomb-black",
+        "lattafa-yara-tous-edp-100ml"
+      ],
+      "atalho": [
+        "o-boticario-egeo-bomb-black",
+        "lattafa-yara-tous-edp-100ml"
+      ],
+      "relacionados": [
+        "presentes-amigo-secreto-ate-50-e-100",
+        "stanley-quick-flip-vale-a-pena"
+      ],
+      "fontes": [
+        {
+          "titulo": "Mercado Livre — Egeo Bomb Black (MLB19325384)",
+          "url": "https://www.mercadolivre.com.br/p/MLB19325384"
+        },
+        {
+          "titulo": "Mercado Livre — Lattafa Yara Tous 100 ml (MLB25553004)",
+          "url": "https://www.mercadolivre.com.br/p/MLB25553004"
+        },
+        {
+          "titulo": "O Boticário — página da marca",
+          "url": "https://www.boticario.com.br/"
+        }
+      ],
+      "introducao": "Perfume de Natal erra quando o frasco não é o que a pessoa usa ou quando o volume da caixa não bate com o que foi combinado. Esta página junta dois anúncios do Mercado Livre que dá para embrulhar: Egeo Bomb Black, de O Boticário, e Lattafa Yara Tous, eau de parfum de 100 ml. Não há teste de pele nem de projeção aqui. O texto só organiza marca, apresentação e o preço consultado em 28 de novembro de 2026.",
+      "secoes": [
+        {
+          "titulo": "Egeo Bomb Black, de O Boticário",
+          "produto": "o-boticario-egeo-bomb-black",
+          "paragrafos": [
+            "O Egeo Bomb Black é uma fragrância da linha Egeo, marca de O Boticário. No catálogo MLB19325384, o preço consultado em 28/11/2026 começou em R$ 97,90. Para amigo secreto com teto de R$ 100, ele fica na margem: o frete pode passar do limite. Para um presente sem teto rígido, o frasco de marca nacional é fácil de repor depois, em loja física da mesma rede, se a pessoa gostar e quiser comprar de novo.",
+            "Antes de pagar, leia o volume escrito no anúncio. A linha Egeo tem mais de um frasco e mais de uma versão Bomb. O nome Bomb Black precisa estar no título, não só a palavra Egeo. Se a página oferecer decant ou miniatura, não é o mesmo presente."
+          ]
+        },
+        {
+          "titulo": "Lattafa Yara Tous, 100 ml",
+          "produto": "lattafa-yara-tous-edp-100ml",
+          "paragrafos": [
+            "O segundo frasco é Lattafa Yara Tous, eau de parfum, 100 ml, catálogo MLB25553004. Na consulta de 28/11/2026 o preço começou em R$ 139. É eau de parfum, não eau de toilette, e o volume deste anúncio é 100 ml. A linha Yara tem outros nomes ao lado. Tous é o que está nesta página.",
+            "R$ 139 já passa do amigo secreto de R$ 100. Encaixa melhor num presente de uma pessoa só, sem teto baixo. Confira o lacre e se o vendedor descreve o frasco de 100 ml, porque existem divisões menores vendidas à parte com o mesmo nome de linha."
+          ]
+        },
+        {
+          "titulo": "Qual dos dois levar",
+          "paragrafos": [
+            "Se o combinado é não passar de R$ 100 no produto, o Egeo foi o que coube na consulta, e ainda assim o frete precisa ser lido. Se o presente pode passar de R$ 100 e a pessoa já comentou que gosta de eau de parfum em frasco de 100 ml, o Yara Tous é o anúncio que declara esse volume. Os dois são presentes de prateleira: não exigem numeração de roupa nem voltagem.",
+            "Nenhum dos dois substitui o perfume que a pessoa já usa se ela pediu a reposição de um frasco específico. Nesse caso, o nome exato do frasco antigo vale mais do que esta dupla. Os botões abrem o Mercado Livre, com aviso de afiliado. O preço pode mudar depois de 28/11/2026."
+          ]
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Os dois cabem num amigo secreto de R$ 100?",
+          "resposta": "Na consulta de 28/11/2026, o Egeo Bomb Black começou em R$ 97,90 e o Yara Tous em R$ 139. Só o primeiro ficou abaixo de R$ 100, e o frete não está incluído."
+        },
+        {
+          "pergunta": "Yara Tous é eau de parfum?",
+          "resposta": "O anúncio desta página descreve Lattafa Yara Tous como eau de parfum de 100 ml. Confira essa concentração no título da loja no dia da compra."
+        }
+      ],
+      "nota": "Podemos receber comissão do Mercado Livre por compras feitas nestes links, sem custo extra para você. Preços de 28/11/2026 podem mudar."
+    },
+    {
+      "status": "aprovado",
+      "publicadoEm": "2026-11-28",
+      "atualizadoEm": "2026-11-28",
+      "fonteFatos": "Preços consultados nos anúncios do Mercado Livre em 28/11/2026. Podem mudar. As fichas descrevem o que o catálogo informa, sem nota de outros compradores.",
+      "slug": "presentes-de-natal-para-quem-joga",
+      "titulo": "Presentes de Natal para quem joga",
+      "tituloSeo": "Presente de Natal para quem joga: DualSense e Stanley",
+      "resumo": "Controle DualSense branco de PS5 e garrafa Stanley Quick Flip de 710 ml, com o preço consultado em 28/11/2026 e o que conferir na caixa.",
+      "categoria": "Games",
+      "produtos": [
+        "controle-dualsense-branco-ps5",
+        "stanley-quick-flip-710ml-preto",
+        "stanley-quick-flip-710ml-branco-polar"
+      ],
+      "atalho": [
+        "controle-dualsense-branco-ps5",
+        "stanley-quick-flip-710ml-preto"
+      ],
+      "relacionados": [
+        "stanley-quick-flip-vale-a-pena",
+        "presentes-amigo-secreto-ate-50-e-100"
+      ],
+      "fontes": [
+        {
+          "titulo": "Mercado Livre — DualSense branco (MLB33997846)",
+          "url": "https://www.mercadolivre.com.br/p/MLB33997846"
+        },
+        {
+          "titulo": "Mercado Livre — Stanley Quick Flip 710 ml preto (MLB47793257)",
+          "url": "https://www.mercadolivre.com.br/p/MLB47793257"
+        },
+        {
+          "titulo": "PlayStation — controle DualSense",
+          "url": "https://www.playstation.com/pt-br/accessories/dualsense-wireless-controller/"
+        }
+      ],
+      "introducao": "Quem joga no PlayStation 5 já tem um controle na caixa do console. Um segundo DualSense, na cor branca, serve quando o sofá tem duas pessoas ou quando o controle do dia a dia gastou. Ao lado, a garrafa Stanley Quick Flip de 710 ml entra na mesa do PC ou na bolsa da partida presencial. Este guia junta esses anúncios do Mercado Livre com o preço consultado em 28 de novembro de 2026 e o que a ficha pede para não levar o acessório errado.",
+      "secoes": [
+        {
+          "titulo": "DualSense branco",
+          "produto": "controle-dualsense-branco-ps5",
+          "paragrafos": [
+            "O catálogo MLB33997846 é o controle DualSense branco para PlayStation 5. Na consulta de 28/11/2026 o preço começou em R$ 359,10. Não é o DualSense Edge, o controle profissional com peças substituíveis e preço de outra faixa. Também não é controle de outras marcas com formato parecido. O nome DualSense e a cor branca precisam estar no título.",
+            "Veja se o anúncio inclui o cabo. Alguns vendedores anunciam só o controle. Para presente, a caixa lacrada com o acabamento branco evita a dúvida de controle usado. O console em si não está neste link: quem não tem PS5 não usa este controle no lugar de um de outra plataforma."
+          ]
+        },
+        {
+          "titulo": "Stanley na mesa de jogo",
+          "produto": "stanley-quick-flip-710ml-preto",
+          "paragrafos": [
+            "A Quick Flip de 710 ml cabe no presente de quem passa horas na cadeira. Há duas cores nesta vitrine: preta, a partir de R$ 149,90, e branco polar, a partir de R$ 139, na mesma data. As duas são 710 ml. A página da Stanley no site compara as cores com mais calma.",
+            "Não misture com um copo térmico menor da mesma marca. 710 ml é o volume destes dois anúncios. Se a pessoa já tem uma garrafa preta, o branco polar é a variação, não um modelo com outra tampa. O guia da Quick Flip detalha essa escolha."
+          ],
+          "guia": "stanley-quick-flip-vale-a-pena"
+        },
+        {
+          "titulo": "O que não comprar no lugar",
+          "paragrafos": [
+            "Controle genérico sem a marca DualSense não entrega os gatilhos adaptativos do controle da Sony. Garrafa de 500 ml ou de outra linha Stanley não é o anúncio de 710 ml. Se o orçamento do Natal estiver mais perto de R$ 100 do que de R$ 360, o DualSense fica caro e a garrafa, ou um presente de outra página, cabe melhor.",
+            "Os botões são links de afiliado do Mercado Livre. O preço pode mudar depois da consulta de 28/11/2026. Confira cor, cabo incluso no controle e volume da garrafa na loja."
+          ]
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "O DualSense branco funciona em qual console?",
+          "resposta": "No PlayStation 5. Este anúncio é o controle DualSense, não um controle de outra plataforma."
+        },
+        {
+          "pergunta": "A Stanley preta e a branca têm o mesmo volume?",
+          "resposta": "Sim, nestes dois anúncios: 710 ml. A diferença da consulta de 28/11/2026 foi a cor e o preço de partida, R$ 149,90 na preta e R$ 139 na branco polar."
+        }
+      ],
+      "nota": "Comissão possível do Mercado Livre nestes links, sem custo extra para você. Preços consultados em 28/11/2026 podem mudar."
+    },
+    {
+      "status": "aprovado",
+      "publicadoEm": "2026-11-28",
+      "atualizadoEm": "2026-11-28",
+      "fonteFatos": "Preços consultados nos anúncios do Mercado Livre em 28/11/2026. Podem mudar. As fichas descrevem o que o catálogo informa, sem nota de outros compradores.",
+      "slug": "presentes-infantis-de-natal",
+      "titulo": "Presentes infantis de Natal com dois sets LEGO",
+      "tituloSeo": "Presente infantil de Natal: LEGO 10713 e 31134",
+      "resumo": "Maleta Classic 10713, com 213 peças, e o ônibus espacial Creator 31134, com o preço consultado em 28/11/2026 e o código para conferir na caixa.",
+      "categoria": "Bebês e Infantil",
+      "produtos": [
+        "lego-classic-maleta-criativa-10713",
+        "lego-creator-31134-onibus-espacial"
+      ],
+      "atalho": [
+        "lego-classic-maleta-criativa-10713",
+        "lego-creator-31134-onibus-espacial"
+      ],
+      "relacionados": [
+        "presentes-amigo-secreto-ate-50-e-100",
+        "presentes-de-natal-para-quem-joga"
+      ],
+      "fontes": [
+        {
+          "titulo": "Mercado Livre — LEGO Classic 10713 (MLB17489277)",
+          "url": "https://www.mercadolivre.com.br/p/MLB17489277"
+        },
+        {
+          "titulo": "Mercado Livre — LEGO Creator 31134 (MLB22621537)",
+          "url": "https://www.mercadolivre.com.br/p/MLB22621537"
+        },
+        {
+          "titulo": "LEGO — set 10713",
+          "url": "https://www.lego.com/pt-br/product/creative-suitcase-10713"
+        }
+      ],
+      "introducao": "Presente infantil de blocos se perde quando a caixa é de outro número. Nesta página há dois sets LEGO que estavam no Mercado Livre em 28/11/2026: a maleta Classic 10713, com 213 peças, e o Creator 3 em 1 31134, o ônibus espacial. Os dois cabem numa faixa de presente abaixo de R$ 100 naquela consulta, sem o frete. O código impresso na embalagem é o que confirma o conjunto.",
+      "secoes": [
+        {
+          "titulo": "Maleta Classic 10713",
+          "produto": "lego-classic-maleta-criativa-10713",
+          "paragrafos": [
+            "O set 10713 é a Maleta Criativa da linha Classic, com 213 peças. Na consulta de 28/11/2026 o preço começou em R$ 94,90. A maleta serve para guardar as peças depois que a criança desmonta. Para presente, isso importa: o brinquedo não fica só numa bandeja aberta. Confira o 10713 na caixa. Outros sets Classic têm maleta ou balde com outra contagem de peças.",
+            "R$ 94,90 está perto de um teto de R$ 100. Se o amigo secreto ou o amigo oculto da escola tiver esse limite, some o frete. O produto sozinho coube na consulta; a entrega pode não caber."
+          ]
+        },
+        {
+          "titulo": "Ônibus espacial Creator 31134",
+          "produto": "lego-creator-31134-onibus-espacial",
+          "paragrafos": [
+            "O set 31134 é da linha Creator 3 em 1 e o modelo principal da caixa é o ônibus espacial. As peças também montam as outras construções descritas na embalagem, que é o formato 3 em 1 da linha. Em 28/11/2026 o preço começou em R$ 78,99, abaixo da maleta.",
+            "Não troque pelo número de um carro ou de um avião Creator que apareça na busca com foto parecida. O 31134 é o código deste anúncio. Criança que já tem vários sets Creator ganha mais com um número que ainda não está na prateleira do que com a repetição de um veículo que ela já montou."
+          ]
+        },
+        {
+          "titulo": "Qual dos dois embrulhar",
+          "paragrafos": [
+            "A maleta 10713 é o presente de quem vai guardar e remontar peças soltas, com 213 peças contadas no anúncio. O 31134 é o presente de quem quer um modelo com tema, o ônibus espacial, e as montagens alternativas da caixa. Na consulta, o 31134 saiu mais em conta. Os dois ficaram abaixo de R$ 100 antes do frete.",
+            "Idade recomendada está na caixa de cada set, não neste texto. Leia a faixa etária impressa pela LEGO antes de dar para criança pequena, por causa de peças que podem soltar. Os botões abrem o Mercado Livre. O preço pode mudar depois de 28/11/2026."
+          ]
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Quantas peças tem a maleta 10713?",
+          "resposta": "O anúncio e a ficha do set 10713 informam 213 peças. Confira esse número na caixa, junto com o código 10713."
+        },
+        {
+          "pergunta": "O 31134 é só o ônibus espacial?",
+          "resposta": "É um set Creator 3 em 1. O modelo em destaque é o ônibus espacial, e a caixa traz as outras montagens feitas com as mesmas peças."
+        }
+      ],
+      "nota": "Links de afiliado: a comissão, se houver, não muda o preço da loja. Valores consultados em 28/11/2026 podem mudar."
+    },
+    {
+      "status": "aprovado",
+      "publicadoEm": "2026-11-28",
+      "atualizadoEm": "2026-11-28",
+      "fonteFatos": "Preços consultados nos anúncios do Mercado Livre em 28/11/2026. Podem mudar. As fichas descrevem o que o catálogo informa, sem nota de outros compradores.",
+      "slug": "stanley-quick-flip-vale-a-pena",
+      "titulo": "Stanley Quick Flip vale a pena? Cores e preços",
+      "tituloSeo": "Stanley Quick Flip 710 ml: preto ou branco polar",
+      "resumo": "Duas cores da Stanley Quick Flip de 710 ml, com o preço consultado em 28/11/2026 e o que separar de outros tamanhos da marca.",
+      "categoria": "Casa e Cozinha",
+      "produtos": [
+        "stanley-quick-flip-710ml-preto",
+        "stanley-quick-flip-710ml-branco-polar"
+      ],
+      "atalho": [
+        "stanley-quick-flip-710ml-preto",
+        "stanley-quick-flip-710ml-branco-polar"
+      ],
+      "relacionados": [
+        "presentes-de-natal-para-quem-joga",
+        "presentes-amigo-secreto-ate-50-e-100"
+      ],
+      "fontes": [
+        {
+          "titulo": "Mercado Livre — Quick Flip 710 ml preto (MLB47793257)",
+          "url": "https://www.mercadolivre.com.br/p/MLB47793257"
+        },
+        {
+          "titulo": "Mercado Livre — Quick Flip 710 ml branco polar (MLB24221867)",
+          "url": "https://www.mercadolivre.com.br/p/MLB24221867"
+        },
+        {
+          "titulo": "Stanley — linha de garrafas",
+          "url": "https://www.stanley1913.com.br/"
+        }
+      ],
+      "introducao": "A Stanley Quick Flip de 710 ml aparece em presente de Natal porque o volume serve o dia inteiro e a tampa é a diferença em relação a um copo aberto. Nesta vitrine há duas cores do mesmo volume: preta e branco polar. A pergunta não é se a marca vale para todo mundo. É se estas duas páginas são o tamanho certo e qual cor estava mais em conta em 28 de novembro de 2026.",
+      "secoes": [
+        {
+          "titulo": "O que é igual nas duas",
+          "paragrafos": [
+            "Os dois anúncios são Quick Flip de 710 ml. Não são o copo de 473 ml nem uma garrafa de outro nome da Stanley com foto parecida. Se o presente precisa caber num porta-copos de carro pequeno, meça antes: 710 ml é um frasco alto. A página da loja traz a medida do anúncio. Use essa medida, não a de outro modelo da marca.",
+            "A escolha entre as cores, neste par, não muda o volume. Muda o visual e o preço de partida da consulta. Quem já tem a preta pode ganhar a branco polar como segunda garrafa, não como um produto de outra capacidade."
+          ]
+        },
+        {
+          "titulo": "Preto e branco polar em 28/11/2026",
+          "produto": "stanley-quick-flip-710ml-preto",
+          "paragrafos": [
+            "A preta, catálogo MLB47793257, começou em R$ 149,90. A branco polar, catálogo MLB24221867, começou em R$ 139. A diferença naquele dia foi de R$ 10,90 no preço de partida, a favor da branco polar. Isso pode inverter. Não trate a branca como sempre mais barata.",
+            "Nenhum dos dois preços inclui frete. Para presente enviado a outra cidade, o frete pesa mais do que esses dez reais. Abra os dois anúncios com o mesmo CEP e compare o total, não só o número do produto."
+          ]
+        },
+        {
+          "titulo": "Quando faz sentido e quando não faz",
+          "paragrafos": [
+            "Faz sentido se a pessoa pediu garrafa para água no trabalho ou na mesa do computador e aceita 710 ml. Não faz sentido se ela pediu um copo pequeno para café ou uma garrafa infantil. Também não substitui uma squeeze de plástico barata quando o teto do amigo secreto é R$ 50: estes dois anúncios passaram de R$ 100 na consulta.",
+            "Confira o nome Quick Flip e os 710 ml no título. Os botões abrem o Mercado Livre. Podemos receber comissão, sem custo extra. O preço pode mudar depois de 28/11/2026."
+          ],
+          "lista": [
+            "Mesmo volume nas duas cores: 710 ml",
+            "Preta a partir de R$ 149,90 em 28/11/2026",
+            "Branco polar a partir de R$ 139 na mesma data",
+            "Frete à parte"
+          ]
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "A Quick Flip preta é maior que a branco polar?",
+          "resposta": "Não nestes anúncios. As duas são de 710 ml. A diferença da consulta foi a cor e o preço de partida."
+        },
+        {
+          "pergunta": "O preço de R$ 139 é o valor final?",
+          "resposta": "Não. É o preço do produto a partir do qual o catálogo branco polar estava em 28/11/2026. Frete e uma mudança de oferta alteram o total."
+        }
+      ],
+      "nota": "Afiliado do Mercado Livre: comissão possível, sem acréscimo para você. Preços consultados em 28/11/2026 podem mudar."
     }
   ]
 }
