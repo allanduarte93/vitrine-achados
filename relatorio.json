@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-02T11:57:54.712Z",
+  "data": "2026-12-09T12:04:34.085Z",
   "site": "https://allanduarte93.github.io/vitrine-achados",
   "paginas": [
     {
@@ -813,10 +813,10 @@
     "porta-temperos-giratorio-inox-com-16-potes-de-vidro-solar"
   ],
   "botaoCelular": {
-    "paginas": 89,
-    "comBotao": 89,
+    "paginas": 90,
+    "comBotao": 90,
     "yMin": 465,
-    "yMax": 667
+    "yMax": 666
   },
   "falhas": [
     "desktop: jornada — busca \"hidratante\" achou 1",
