@@ -2085,6 +2085,119 @@
         }
       ],
       "nota": "Afiliado do Mercado Livre: comissão possível, sem acréscimo para você. Preços consultados em 28/11/2026 podem mudar."
+    },
+    {
+      "slug": "xiaomi-smart-band-9-active-iphone-natacao-bateria",
+      "status": "aprovado",
+      "titulo": "Xiaomi Smart Band 9 Active: funciona com iPhone, pode nadar e o que mede",
+      "resumo": "Compatibilidade com iPhone e Android, o que 5 ATM permite na água, bateria real e o que a pulseira mede, segundo a Xiaomi.",
+      "categoria": "Eletrônicos",
+      "publicadoEm": "2026-12-09",
+      "atualizadoEm": "2026-12-09",
+      "produtos": [
+        "xiaomi-smart-band-9-active-preta-xiaomi"
+      ],
+      "fonteFatos": "Página do produto e ficha de especificações da Xiaomi Brasil e perguntas frequentes oficiais da Xiaomi sobre a Smart Band 9 Active (consultadas em 09/12/2026). Onde o anúncio da loja diverge da ficha do fabricante, o guia informa a ficha do fabricante.",
+      "fontes": [
+        {
+          "titulo": "Xiaomi Brasil — Xiaomi Smart Band 9 Active (página do produto)",
+          "url": "https://www.mi.com/br/product/xiaomi-smart-band-9-active/"
+        },
+        {
+          "titulo": "Xiaomi Brasil — Xiaomi Smart Band 9 Active (especificações)",
+          "url": "https://www.mi.com/br/product/xiaomi-smart-band-9-active/specs/"
+        },
+        {
+          "titulo": "Xiaomi — perguntas frequentes da Smart Band 9 Active (em inglês)",
+          "url": "https://www.mi.com/global/support/faq/details/KA-512710/"
+        }
+      ],
+      "introducao": "A Xiaomi Smart Band 9 Active é a pulseira de entrada da linha. Antes de comprar, três dúvidas aparecem sempre: se ela funciona com iPhone, se pode entrar na piscina e quanto a bateria dura de verdade. Este guia responde com o que a própria Xiaomi publica na página do produto, na ficha de especificações e nas perguntas frequentes oficiais. Onde o fabricante não fala de um assunto, o guia diz isso em vez de completar com suposição.",
+      "secoes": [
+        {
+          "titulo": "Funciona com iPhone? Sim, com limitações",
+          "produto": "xiaomi-smart-band-9-active-preta-xiaomi",
+          "paragrafos": [
+            "A ficha da Xiaomi informa compatibilidade com Android 8.0 ou posterior e iOS 12.0 ou posterior. A conexão é por Bluetooth 5.3 e o aplicativo é o Mi Fitness, nos dois sistemas.",
+            "No iPhone, as perguntas frequentes oficiais apontam diferenças. Não há resposta rápida a SMS pela pulseira, porque o iOS não dá essa permissão. Apps fora da lista pré-definida aparecem com ícone padrão nas notificações. E o iOS não permite proteger o Mi Fitness em segundo plano, então o sistema pode fechar o app e a pulseira deixa de receber avisos até ele voltar. A Xiaomi também diz que o modo de economia de energia do iPhone piora a estabilidade da conexão.",
+            "Em qualquer celular, a pulseira avisa sobre chamadas e permite recusar, mas não atender. O recurso Eventos funciona só com celulares Xiaomi e Redmi, e o controle de música e de câmera aparece na página como suportado somente em alguns modelos."
+          ]
+        },
+        {
+          "titulo": "Pode nadar? Em piscina e água rasa",
+          "paragrafos": [
+            "A resistência informada é de 5 ATM, que a Xiaomi equipara a 50 metros pela norma ISO 22810:2010. Isso não quer dizer que dá para mergulhar a 50 metros. A própria página limita o uso a piscinas, natação perto da praia e atividades em água rasa.",
+            "A Xiaomi diz que a pulseira não é indicada para banho quente, sauna, águas termais, mergulho e esportes aquáticos de alta velocidade, e pede para evitar o impacto direto de correnteza forte. A página avisa ainda que a resistência à água não é permanente e pode diminuir com o tempo. Quem quer a pulseira principalmente para nadar deve ler também a lista de modos esportivos no app, porque a página brasileira cita mais de 50 modos sem detalhar quais são de natação."
+          ]
+        },
+        {
+          "titulo": "Bateria: os 18 dias e o uso real",
+          "paragrafos": [
+            "A ficha da Xiaomi informa bateria de 300 mAh, até 18 dias no uso típico e 9 dias no uso intenso. O uso típico do teste da marca mede a frequência cardíaca a cada 30 minutos, o oxigênio no sangue só duas vezes por dia, de forma manual, e 100 mensagens por dia.",
+            "Nas perguntas frequentes, a própria Xiaomi diz que, com todo o monitoramento de saúde ligado, a duração normal fica em cerca de 6 dias, e abaixo de 4 dias se outras funções forem muito usadas. A recarga é por cabo magnético próprio, que vem na caixa, em menos de 2 horas.",
+            "Atenção: a descrição do anúncio nesta vitrine fala em 200 mAh e cerca de uma semana, número diferente da ficha do fabricante. Antes de comprar, confira no anúncio se o nome do modelo é exatamente Smart Band 9 Active."
+          ]
+        },
+        {
+          "titulo": "O que ela mede e o que não mede",
+          "paragrafos": [
+            "Segundo a Xiaomi, a pulseira acompanha frequência cardíaca, oxigênio no sangue (SpO2), sono com fases profunda, leve e REM, estresse e ciclo menstrual. Os alertas de frequência cardíaca anormal e de oxigênio baixo precisam ser ligados manualmente no app.",
+            "A marca avisa que o produto não foi feito para fins médicos nem para diagnóstico, e que a medição de SpO2 e as previsões de ciclo são apenas para referência pessoal. Pulseira frouxa também atrapalha as leituras.",
+            "As páginas oficiais não citam GPS nem NFC. As perguntas frequentes recomendam levar o celular conectado para registrar o trajeto do exercício, o que indica que o percurso depende do telefone. Quem precisa de GPS na própria pulseira ou de pagamento por aproximação não encontra esses recursos na ficha oficial deste modelo."
+          ]
+        }
+      ],
+      "tabela": {
+        "titulo": "Ficha rápida (segundo a Xiaomi)",
+        "colunas": [
+          "",
+          "Xiaomi Smart Band 9 Active"
+        ],
+        "linhas": [
+          [
+            "Celulares",
+            "Android 8.0+ e iOS 12.0+, app Mi Fitness"
+          ],
+          [
+            "Água",
+            "5 ATM: piscina e água rasa; não para banho quente, sauna ou mergulho"
+          ],
+          [
+            "Bateria",
+            "300 mAh; até 18 dias típico, 9 intenso, cerca de 6 com todo o monitoramento"
+          ],
+          [
+            "Recarga",
+            "Cabo magnético próprio, menos de 2 horas"
+          ],
+          [
+            "Tela",
+            "TFT de 1,47 polegada"
+          ],
+          [
+            "GPS e NFC",
+            "Não citados nas páginas oficiais"
+          ],
+          [
+            "Na caixa",
+            "Pulseira, cabo de recarga e manual"
+          ]
+        ]
+      },
+      "perguntas": [
+        {
+          "pergunta": "A Smart Band 9 Active responde mensagens no iPhone?",
+          "resposta": "Não. Segundo as perguntas frequentes da Xiaomi, a resposta rápida a SMS só funciona no Android, porque o iOS não dá essa permissão. No iPhone, a pulseira mostra as notificações."
+        },
+        {
+          "pergunta": "Dá para atender ligação pela Smart Band 9 Active?",
+          "resposta": "Não. A pulseira avisa sobre a chamada e permite recusar, mas a Xiaomi informa que ela não atende ligações."
+        },
+        {
+          "pergunta": "Posso tomar banho quente com a Smart Band 9 Active?",
+          "resposta": "A Xiaomi diz que ela não é indicada para banho quente, sauna, águas termais ou mergulho. O uso na água previsto é piscina e água rasa."
+        }
+      ]
     }
   ]
 }
