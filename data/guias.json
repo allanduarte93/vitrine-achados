@@ -2198,6 +2198,155 @@
           "resposta": "A Xiaomi diz que ela não é indicada para banho quente, sauna, águas termais ou mergulho. O uso na água previsto é piscina e água rasa."
         }
       ]
+    },
+    {
+      "slug": "philips-oneblade-qp1425-molhado-seco-lamina",
+      "status": "aprovado",
+      "titulo": "Philips OneBlade QP1425: uso no banho, troca da lâmina e pente ajustável",
+      "resumo": "OneBlade QP1425/10: uso seco ou molhado, por que não funciona na tomada, quando trocar a lâmina e o que conferir no anúncio.",
+      "categoria": "Beleza e Cuidados",
+      "publicadoEm": "2026-12-16",
+      "atualizadoEm": "2026-12-16",
+      "produtos": [
+        "philips-oneblade-qp1425-10-aparador-e-barbeador-5-em-1-philips"
+      ],
+      "fonteFatos": "Página do QP1425/10, páginas das lâminas de reposição e artigos de suporte da Philips Brasil (consultados em 16/12/2026). A medida do pente e a autonomia vêm do anúncio da loja, e o guia indica isso onde aparecem.",
+      "fontes": [
+        {
+          "titulo": "Philips Brasil — OneBlade Rosto QP1425/10",
+          "url": "https://www.philips.com.br/c-p/QP1425_10/oneblade-face"
+        },
+        {
+          "titulo": "Philips Brasil — lâmina original QP220/51",
+          "url": "https://www.philips.com.br/c-p/QP220_51/oneblade-lamina-substituivel"
+        },
+        {
+          "titulo": "Philips Brasil — OneBlade Rosto QP1424/10",
+          "url": "https://www.philips.com.br/c-p/QP1424_10/oneblade-face"
+        },
+        {
+          "titulo": "Philips Brasil — lâminas e kit para o corpo QP630/51",
+          "url": "https://www.philips.com.br/c-p/QP630_51/lamina-substituivel-oneblade"
+        },
+        {
+          "titulo": "Philips Brasil — uso na pele seca ou molhada",
+          "url": "https://www.philips.com.br/c-f/XC000015359/posso-usar-o-philips-oneblade-na-pele-seca-ou-molhada"
+        },
+        {
+          "titulo": "Philips Brasil — uso conectado à tomada",
+          "url": "https://www.philips.com.br/c-f/XC000002875/posso-usar-o-philips-oneblade-conectado-%C3%A0-tomada"
+        },
+        {
+          "titulo": "Philips Brasil — quando substituir a lâmina",
+          "url": "https://www.philips.com.br/c-f/XC000020486/quando-devo-substituir-a-l%C3%A2mina-do-philips-oneblade"
+        },
+        {
+          "titulo": "Philips Brasil — como limpar o OneBlade",
+          "url": "https://www.philips.com.br/c-f/XC000002109/como-limpar-o-philips-oneblade"
+        },
+        {
+          "titulo": "Philips Brasil — como usar o OneBlade no corpo",
+          "url": "https://www.philips.com.br/c-f/XC000016195/como-usar-o-oneblade-no-meu-corpo"
+        },
+        {
+          "titulo": "Philips Brasil — garantia estendida OneBlade",
+          "url": "https://www.philips.com.br/c-w/promocoes/promo-extended-warranty-oneblade-2026"
+        }
+      ],
+      "introducao": "O OneBlade QP1425/10 é um aparelho da Philips para aparar, contornar e barbear com uma lâmina só. Quem está decidindo a compra costuma querer saber se ele vai para o chuveiro, se funciona ligado na tomada e de quanto em quanto tempo a lâmina precisa ser trocada, já que essa peça é um gasto que continua depois da compra. As respostas abaixo vêm das páginas de produto e de suporte da Philips Brasil.",
+      "secoes": [
+        {
+          "titulo": "Seco, molhado ou no chuveiro",
+          "produto": "philips-oneblade-qp1425-10-aparador-e-barbeador-5-em-1-philips",
+          "paragrafos": [
+            "A Philips indica o QP1425/10 para pele seca ou molhada. O suporte da marca afirma que todos os modelos OneBlade podem ser usados com ou sem gel ou espuma e também no chuveiro. A entrada de carregamento não tem tampa, e segundo a marca não é preciso cobri-la no banho.",
+            "O mesmo artigo faz uma ressalva útil: a seco o resultado costuma ser melhor, porque o pelo molhado tende a grudar na pele. Para quem prefere espuma ou gel, a recomendação é enxaguar a lâmina com frequência durante o uso."
+          ]
+        },
+        {
+          "titulo": "Na tomada ele não funciona",
+          "paragrafos": [
+            "O OneBlade só trabalha sem fio. A Philips explica que isso é uma medida de segurança, porque o aparelho pode ser usado com água. Na prática, se a bateria acabar no meio da barba, não dá para ligar o cabo e terminar: é preciso recarregar antes.",
+            "O anúncio da loja informa até 30 minutos de autonomia. A página brasileira do produto não traz esse número nem o tempo de recarga, então vale consultar o manual que acompanha o aparelho. A página também não diz se o adaptador de parede vem na caixa: ele aparece na lista de peças e acessórios. Confira esse item no anúncio."
+          ]
+        },
+        {
+          "titulo": "Lâmina: duração e reposição",
+          "paragrafos": [
+            "O produto vem com uma lâmina original. A Philips fala em até 4 meses de uso por lâmina, considerando duas vezes por semana, e avisa que o resultado real pode variar. Mantido esse ritmo, são cerca de três lâminas por ano. Quem usa mais vezes por semana deve contar com trocas mais próximas.",
+            "A própria lâmina tem um indicador de desgaste: quando o símbolo de substituição aparece com clareza, é hora de trocar. Antes de comprar o aparelho, veja também quanto custa a reposição, porque ela pesa no gasto total."
+          ],
+          "lista": [
+            "QP220/51: duas lâminas originais, com a série QP14xx na lista de compatibilidade",
+            "QP630/51: três lâminas originais e um kit para o corpo, com o QP1425/10 entre os produtos compatíveis"
+          ]
+        },
+        {
+          "titulo": "Pente ajustável, contorno e uso no corpo",
+          "paragrafos": [
+            "O QP1425/10 traz um pente ajustável 5 em 1, de desenho aberto para não acumular pelos. O anúncio informa comprimentos de 1 a 5 mm. Já o QP1424/10, modelo parecido da mesma linha, vem com dois pentes separados, de 1 mm e 3 mm. Para quem usa a barba mais comprida do que 5 mm, o pente deste modelo não atende. Para contornos, a lâmina tem dois lados e corta em qualquer direção.",
+            "A Philips classifica este modelo como OneBlade Rosto. O suporte da marca diz que a linha também serve para pelos do corpo, mas indica acessórios de proteção em áreas sensíveis, como virilha e axilas. A página do QP1425/10 não lista esses acessórios como parte do produto; o kit para o corpo é vendido à parte. O OneBlade não é indicado para o cabelo."
+          ]
+        },
+        {
+          "titulo": "Limpeza e garantia",
+          "paragrafos": [
+            "A orientação é limpar depois de cada uso: retirar o pente, soprar os pelos soltos e passar a lâmina e a alça em água morna, com o aparelho ligado e fora da tomada. O pente é lavado separado. Não bata o aparelho na pia, não seque a lâmina com toalha e não use objetos pontiagudos para tirar pelos.",
+            "A página do produto exibe 3 anos de garantia. Já a página de garantia estendida, que inclui o QP1425/10, fala em até 3 anos, com 1 ano adicional para quem registra o aparelho. Por isso, guarde a nota fiscal e faça o registro no site da Philips depois da compra."
+          ]
+        }
+      ],
+      "tabela": {
+        "titulo": "Ficha rápida",
+        "colunas": [
+          "",
+          "Philips OneBlade QP1425/10"
+        ],
+        "linhas": [
+          [
+            "Uso na água",
+            "Pele seca ou molhada, inclusive no chuveiro"
+          ],
+          [
+            "Ligado na tomada",
+            "Não funciona; uso somente sem fio"
+          ],
+          [
+            "Pente",
+            "Ajustável 5 em 1; 1 a 5 mm segundo o anúncio"
+          ],
+          [
+            "Autonomia",
+            "Até 30 minutos segundo o anúncio"
+          ],
+          [
+            "Lâmina",
+            "1 original; até 4 meses com uso duas vezes por semana"
+          ],
+          [
+            "Reposição",
+            "QP220/51 ou QP630/51"
+          ],
+          [
+            "Adaptador de parede",
+            "A página oficial não informa se vem na caixa"
+          ]
+        ]
+      },
+      "perguntas": [
+        {
+          "pergunta": "Posso usar o OneBlade QP1425 enquanto ele carrega?",
+          "resposta": "Não. Segundo o suporte da Philips, o OneBlade funciona somente sem fio, por segurança, e não liga quando está conectado à tomada."
+        },
+        {
+          "pergunta": "Como saber a hora de trocar a lâmina do OneBlade?",
+          "resposta": "Observe o indicador de desgaste na lâmina. Quando o símbolo de substituição aparece com clareza, a Philips recomenda a troca. A referência é de até 4 meses com uso duas vezes por semana."
+        },
+        {
+          "pergunta": "O OneBlade QP1425 serve para cortar cabelo?",
+          "resposta": "Não. A Philips diz que o OneBlade não é indicado para o cabelo e recomenda outros aparelhos da marca para isso."
+        }
+      ]
     }
   ]
 }
