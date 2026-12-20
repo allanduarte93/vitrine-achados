@@ -4,7 +4,7 @@ import { mkdtempSync, readFileSync, readdirSync, rmSync, existsSync } from "node
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { build } from "../src/build.mjs";
-import { aplicarRegistroImagens, imagemValida, ehCdnAmazon } from "../src/lib/imagens.mjs";
+import { aplicarRegistroImagens, imagemValida, ehCdnAmazon, ehMiniaturaMl } from "../src/lib/imagens.mjs";
 import { aplicarImagensAmazonNoCatalogo, buscarImagensAmazon, FONTE_AMAZON } from "../src/lib/amazon-imagens.mjs";
 import { urlImagemCatalogoMl } from "../src/lib/ml-imagens.mjs";
 import { cardProduto } from "../src/lib/render.mjs";
@@ -61,6 +61,17 @@ test("Mercado Livre: só aceita URL https do CDN oficial", () => {
   assert.equal(urlImagemCatalogoMl({ pictures: [{ url: "http://http2.mlstatic.com/D_1.jpg" }] }), null);
   assert.equal(urlImagemCatalogoMl({ pictures: [{ secure_url: "https://cdn.exemplo.invalid/a.jpg" }] }), null);
   assert.equal(urlImagemCatalogoMl({ pictures: [{ secure_url: "https://http2.mlstatic.com/D_Q_NP_2X_1-MLA1-AB.webp" }] }), "https://http2.mlstatic.com/D_Q_NP_2X_1-MLA1-AB.webp");
+});
+
+test("Mercado Livre: miniatura pequena não é foto publicável", () => {
+  assert.equal(ehMiniaturaMl("https://http2.mlstatic.com/D_Q_NP_2X_1-MLA1-AB.webp"), true);
+  assert.equal(ehMiniaturaMl("https://http2.mlstatic.com/D_Q_NP_1-MLA1-R.webp"), true);
+  assert.equal(ehMiniaturaMl("https://http2.mlstatic.com/D_NQ_NP_1-MLA1-I.webp"), true);
+  assert.equal(ehMiniaturaMl("https://http2.mlstatic.com/D_NQ_NP_1-MLA1-S.webp"), true);
+  assert.equal(ehMiniaturaMl("https://http2.mlstatic.com/D_NQ_NP_2X_1-MLA1-F.webp"), false);
+  assert.equal(ehMiniaturaMl("https://http2.mlstatic.com/D_NQ_NP_2X_1-MLA1-B.webp"), false);
+  assert.equal(imagemValida({ imagem: "https://http2.mlstatic.com/D_Q_NP_2X_1-MLA1-AB.webp", imagemPermitida: true, imagemFonte: "fixture" }), false);
+  assert.equal(imagemValida({ imagem: "https://http2.mlstatic.com/D_NQ_NP_2X_1-MLA1-F.webp", imagemPermitida: true, imagemFonte: "fixture" }), true);
 });
 
 test("build público: nenhum card, busca ou página de produto sem imagem", () => {

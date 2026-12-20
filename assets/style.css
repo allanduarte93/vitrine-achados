@@ -173,7 +173,7 @@ a.cat:hover { transform: translateY(-3px); box-shadow: var(--sombra-forte); }
 .card { background: var(--papel); border-radius: var(--raio); box-shadow: var(--sombra); display: flex; flex-direction: column; overflow: hidden; transition: transform .15s, box-shadow .15s; }
 .card:hover { transform: translateY(-3px); box-shadow: var(--sombra-forte); }
 .card-img { aspect-ratio: 1 / 1; background: #fff; display: grid; place-items: center; border-bottom: 1px solid var(--linha); position: relative; }
-.card-img img { width: 100%; height: 100%; object-fit: contain; padding: 14px; }
+.card-img img { width: 100%; height: 100%; object-fit: contain; object-position: center; padding: 14px; background: #fff; }
 .sem-foto { width: 100%; height: 100%; display: grid; place-items: center; }
 .sem-foto .bolha { width: 92px; height: 92px; border-radius: 28px; display: grid; place-items: center; }
 .selo-lojas { position: absolute; left: 10px; top: 10px; background: var(--verde-suave); color: var(--verde); font-size: 12px; font-weight: 800; border-radius: 999px; padding: 4px 10px; display: inline-flex; gap: 4px; align-items: center; }
@@ -208,8 +208,8 @@ a.cat:hover { transform: translateY(-3px); box-shadow: var(--sombra-forte); }
 
 /* Produto */
 .produto-grade { display: grid; grid-template-columns: 1fr 1.1fr; gap: 28px; align-items: start; padding: 8px 0 24px; }
-.produto-img { background: #fff; border-radius: 22px; aspect-ratio: 1 / 1; display: grid; place-items: center; box-shadow: var(--sombra); position: sticky; top: 140px; overflow: hidden; }
-.produto-img img { width: 100%; height: 100%; object-fit: contain; padding: 28px; }
+.produto-img { background: #fff; border-radius: 22px; aspect-ratio: 1 / 1; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); place-items: center; box-shadow: var(--sombra); position: sticky; top: 140px; overflow: hidden; }
+.produto-img img { width: 100%; height: 100%; max-width: 100%; max-height: 100%; min-width: 0; min-height: 0; object-fit: contain; object-position: center; padding: 28px; background: #fff; }
 .produto-img .sem-foto .bolha { width: 160px; height: 160px; border-radius: 44px; }
 .produto-info h1 { font-size: clamp(24px, 3.4vw, 34px); margin: 8px 0 6px; }
 .produto-meta { color: var(--suave); margin: 0 0 18px; display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px; }
@@ -402,7 +402,7 @@ a.cat:hover { transform: translateY(-3px); box-shadow: var(--sombra-forte); }
 .card { border: 1px solid var(--linha); box-shadow: none; border-radius: var(--raio); }
 .card:hover { transform: none; box-shadow: var(--sombra-forte); border-color: #d6dae6; }
 .card-img { aspect-ratio: 1 / 1 !important; display: block; background: #fff; text-decoration: none; overflow: hidden; }
-.card-img img { display: block; width: 100%; height: 100%; object-fit: contain; padding: 12px; transition: transform .25s ease; }
+.card-img img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; padding: 16px; background: #fff; transition: transform .25s ease; }
 .card:hover .card-img img { transform: scale(1.03); }
 .card-corpo { padding: 14px 14px 16px; gap: 6px; }
 .card-cat { font-size: 11px; letter-spacing: .09em; }
@@ -498,9 +498,9 @@ a.cat:hover { transform: none; box-shadow: var(--sombra); border-color: #d6dae6;
 /* ===== Vitrine com fotos reais + recomendações editoriais ===== */
 /* Topo: mosaico com fotos reais dos anúncios (não ilustração) */
 .hero-fotos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 420px; justify-self: end; width: 100%; }
-.hero-foto { aspect-ratio: 1 / 1; background: #fff; border: 1px solid var(--linha); border-radius: 18px; display: grid; place-items: center; overflow: hidden; box-shadow: var(--sombra); }
+.hero-foto { aspect-ratio: 1 / 1; background: #fff; border: 1px solid var(--linha); border-radius: 18px; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); place-items: center; overflow: hidden; box-shadow: var(--sombra); }
 .hero-foto:nth-child(2) { transform: translateY(18px); } .hero-foto:nth-child(4) { transform: translateY(18px); }
-.hero-foto img { width: 100%; height: 100%; object-fit: contain; padding: 14px; }
+.hero-foto img { width: 100%; height: 100%; max-width: 100%; max-height: 100%; min-width: 0; min-height: 0; object-fit: contain; object-position: center; padding: 14px; background: #fff; }
 
 /* Destaques: 3 colunas, fotos grandes */
 .grade-destaque, .grade-3 { grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -613,8 +613,8 @@ a.cat:hover { transform: none; box-shadow: var(--sombra); border-color: #d6dae6;
 
 /* Produto dentro da seção do guia */
 .guia-prod-inline { display: flex; gap: 14px; align-items: center; margin: 4px 0 14px; padding: 12px; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); }
-.guia-prod-inline .gpi-img { flex: 0 0 104px; width: 104px; height: 104px; display: block; }
-.guia-prod-inline .gpi-img img { width: 100%; height: 100%; object-fit: contain; }
+.guia-prod-inline .gpi-img { flex: 0 0 104px; width: 104px; height: 104px; display: block; background: #fff; }
+.guia-prod-inline .gpi-img img { width: 100%; height: 100%; object-fit: contain; object-position: center; padding: 8px; background: #fff; }
 .guia-prod-inline .gpi-corpo { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .guia-prod-inline .gpi-nome { font-weight: 600; line-height: 1.35; }
 .gpi-guia { font-weight: 600; }
@@ -634,7 +634,7 @@ a.cat:hover { transform: none; box-shadow: var(--sombra); border-color: #d6dae6;
   .produto-grade .produto-info > .ofertas { order: 4; }
   .produto-grade > .produto-img, .produto-grade > .produto-ficha { order: 5; }
   .produto-img { max-height: none; aspect-ratio: auto; min-height: 220px; }
-  .produto-img img { max-height: 280px; padding: 16px; }
+  .produto-img img { max-height: 280px; width: 100%; height: auto; object-fit: contain; object-position: center; padding: 16px; background: #fff; }
   .foto-fonte { position: static; display: block; margin: 8px 10px 10px; background: transparent; }
   .ofertas-tit { margin-bottom: 8px; }
   .oferta { padding: 12px 14px; }

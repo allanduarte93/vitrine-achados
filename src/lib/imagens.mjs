@@ -8,6 +8,22 @@ const idOferta = (o) => String(o.identificador || "").toUpperCase().replace(/^ML
 
 const EXT_IMAGEM = /\.(webp|avif|jpe?g|png|gif)$/i;
 
+/**
+ * Miniatura do CDN do Mercado Livre: prefixo D_Q_NP_ (qualidade baixa) ou sufixos
+ * de thumbnail (-R 70x70, -I, -S, -AB 448x448). A foto publicada precisa ser a
+ * variante HD (D_NQ_NP_…-F.webp, -B.webp etc.).
+ */
+export const ehMiniaturaMl = (url) => {
+  try {
+    const u = new URL(url);
+    if (!u.hostname.toLowerCase().endsWith("mlstatic.com")) return false;
+    const path = u.pathname;
+    return /\/D_Q_NP_/i.test(path) || /-(?:R|I|S|AB)\.webp$/i.test(path);
+  } catch {
+    return /D_Q_NP_/i.test(String(url || "")) || /-(?:R|I|S|AB)\.webp(?:\?|$)/i.test(String(url || ""));
+  }
+};
+
 /** CDN da Amazon: o acordo não permite gravar a imagem nem guardar o link por mais de 24 horas. */
 export const ehCdnAmazon = (url) => {
   try {
@@ -33,6 +49,7 @@ export const imagemValida = (p, { permitirCdnAmazon = true } = {}) => {
     const u = new URL(url);
     if (u.protocol !== "https:") return false;
     if (ehCdnAmazon(url) && !permitirCdnAmazon) return false;
+    if (ehMiniaturaMl(url)) return false;
     return EXT_IMAGEM.test(u.pathname) || ehCdnAmazon(url) || u.hostname.endsWith("mlstatic.com");
   } catch {
     return false;

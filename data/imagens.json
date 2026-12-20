@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-11-28",
+  "atualizadoEm": "2026-12-20",
   "regra": "Foto só aparece com autorizacao 'autorizada', ou 'condicional' com a loja da condição confirmada em config.afiliados.programasConfirmados (na prévia local, condicional também aparece). A url precisa ser a mesma do catálogo e a identificação precisa bater com a oferta do produto.",
   "produtos": {
     "conjunto-fitness-feminino-legging-top-academia-suplex-zero-transparencia": {
@@ -148,7 +148,7 @@
       "identificacao": "MLB24326256",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB24326256",
       "variacao": "produto de catálogo do ML (/p/): modelo e variação fixados pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_695558-MLA119937437423_102026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_695558-MLA119937437423_102026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -162,7 +162,7 @@
       "identificacao": "MLB21361292",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB21361292",
       "variacao": "CeraVe loção hidratante, frasco de 473 ml",
-      "url": "https://http2.mlstatic.com/D_Q_NP_930930-MLA118355221530_102026-R.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_930930-MLA118355221530_102026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
       "autorizacao": "condicional",
       "condicao": {
@@ -176,7 +176,7 @@
       "identificacao": "MLB19603205",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB19603205",
       "variacao": "produto de catálogo do ML (/p/): modelo e variação fixados pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_662415-MLA97812910758_112025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_662415-MLA97812910758_112025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -190,7 +190,7 @@
       "identificacao": "MLB6087971",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB6087971",
       "variacao": "produto de catálogo do ML (/p/): modelo e variação fixados pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_608162-MLA112813208483_062026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_608162-MLA112813208483_062026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -204,7 +204,7 @@
       "identificacao": "MLB63904966",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB63904966",
       "variacao": "produto de catálogo do ML (/p/): modelo e variação fixados pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_895409-MLA117834564002_102026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_895409-MLA117834564002_102026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -218,7 +218,7 @@
       "identificacao": "MLB18932156",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB18932156",
       "variacao": "produto de catálogo do ML (/p/): modelo e variação fixados pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_620576-MLA99958768953_112025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_620576-MLA99958768953_112025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -232,7 +232,7 @@
       "identificacao": "MLB54982411",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB54982411",
       "variacao": "Galaxy A17, 256 GB, 8 GB de RAM, cor azul",
-      "url": "https://http2.mlstatic.com/D_Q_NP_889169-MLA96868779849_102025-R.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_889169-MLA96868779849_102025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
       "autorizacao": "condicional",
       "condicao": {
@@ -246,7 +246,7 @@
       "identificacao": "MLB24117280",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB24117280",
       "variacao": "produto de catálogo do ML (/p/): modelo e variação fixados pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_673950-MLA99394598783_112025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_673950-MLA99394598783_112025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -260,7 +260,7 @@
       "identificacao": "MLB25656186",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB25656186",
       "variacao": "produto de catálogo do ML (/p/): modelo e variação fixados pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_944838-MLA99549576346_122025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_944838-MLA99549576346_122025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -274,7 +274,7 @@
       "identificacao": "MLB15982844",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB15982844",
       "variacao": "produto de catálogo do ML (/p/): modelo e variação fixados pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_713073-MLA87288318879_072025-V.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_713073-MLA87288318879_072025-F.webp",
       "fonte": "Listas de afiliados do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -332,7 +332,7 @@
       "identificacao": "MLB26080271",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB26080271",
       "variacao": "Elseve Óleo Extraordinário, frasco de 100 ml",
-      "url": "https://http2.mlstatic.com/D_Q_NP_775128-MLA120018457362_112026-R.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_775128-MLA120018457362_112026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
       "autorizacao": "condicional",
       "condicao": {
@@ -401,7 +401,7 @@
       "identificacao": "MLB19694427",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB19694427",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_717664-MLA116175833066_092026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_717664-MLA116175833066_092026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -415,7 +415,7 @@
       "identificacao": "MLB36931922",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB36931922",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_685367-MLA115708034876_092026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_685367-MLA115708034876_092026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -429,7 +429,7 @@
       "identificacao": "MLB19549827",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB19549827",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_938312-MLA120089437603_102026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_938312-MLA120089437603_102026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -443,7 +443,7 @@
       "identificacao": "MLB18995413",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB18995413",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_953920-MLA111544908875_052026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_953920-MLA111544908875_052026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -457,7 +457,7 @@
       "identificacao": "MLB18638651",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB18638651",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_931087-MLA100025900529_122025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_931087-MLA100025900529_122025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -471,7 +471,7 @@
       "identificacao": "MLB18580665",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB18580665",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_742671-MLU78597786812_082024-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_742671-MLU78597786812_082024-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -485,7 +485,7 @@
       "identificacao": "MLB22871761",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB22871761",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_842831-MLA99963285219_112025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_842831-MLA99963285219_112025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -499,7 +499,7 @@
       "identificacao": "MLB22616606",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB22616606",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_877904-MLA99432213078_112025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_877904-MLA99432213078_112025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -513,7 +513,7 @@
       "identificacao": "MLB64322156",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB64322156",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_750670-MLA118429558724_102026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_750670-MLA118429558724_102026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -527,7 +527,7 @@
       "identificacao": "MLB54944960",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB54944960",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_828888-MLA98664329930_112025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_828888-MLA98664329930_112025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -541,7 +541,7 @@
       "identificacao": "MLB24001849",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB24001849",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_948099-MLA109212540976_042026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_948099-MLA109212540976_042026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -555,7 +555,7 @@
       "identificacao": "MLB41221309",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB41221309",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_735112-MLA115743494554_092026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_735112-MLA115743494554_092026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -569,7 +569,7 @@
       "identificacao": "MLB19148895",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB19148895",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_794205-MLU72571489728_112023-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_794205-MLU72571489728_112023-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -583,7 +583,7 @@
       "identificacao": "MLB49652036",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB49652036",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_875331-MLA117081876247_092026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_875331-MLA117081876247_092026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -597,7 +597,7 @@
       "identificacao": "MLB39232292",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB39232292",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_733302-MLA99505909882_112025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_733302-MLA99505909882_112025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -611,7 +611,7 @@
       "identificacao": "MLB25929487",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB25929487",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_603981-MLA115262802698_082026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_603981-MLA115262802698_082026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -625,7 +625,7 @@
       "identificacao": "MLB30144703",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB30144703",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_981459-MLA117136184907_092026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_981459-MLA117136184907_092026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -639,7 +639,7 @@
       "identificacao": "MLB24076624",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB24076624",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_648315-MLA113252989356_072026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_648315-MLA113252989356_072026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -653,7 +653,7 @@
       "identificacao": "MLB47320998",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB47320998",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_654384-MLA88062175998_072025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_654384-MLA88062175998_072025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -667,7 +667,7 @@
       "identificacao": "MLB20693097",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB20693097",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_912680-MLA113675550524_072026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_912680-MLA113675550524_072026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -681,7 +681,7 @@
       "identificacao": "MLB27634376",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB27634376",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_986811-MLA112845656392_072026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_986811-MLA112845656392_072026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -695,7 +695,7 @@
       "identificacao": "MLB19530922",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB19530922",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_708210-MLA100016985413_122025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_708210-MLA100016985413_122025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -709,7 +709,7 @@
       "identificacao": "MLB24154306",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB24154306",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_909317-MLA109629044634_042026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_909317-MLA109629044634_042026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -723,7 +723,7 @@
       "identificacao": "MLB19743409",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB19743409",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_629102-MLA114046222711_072026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_629102-MLA114046222711_072026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -737,7 +737,7 @@
       "identificacao": "MLB79160251",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB79160251",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_899347-MLA115984378274_092026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_899347-MLA115984378274_092026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -751,7 +751,7 @@
       "identificacao": "MLB51912486",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB51912486",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_983860-MLA100086305353_122025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_983860-MLA100086305353_122025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -765,7 +765,7 @@
       "identificacao": "MLB30907613",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB30907613",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_786927-MLU74164522516_012024-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_786927-MLU74164522516_012024-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -779,7 +779,7 @@
       "identificacao": "MLB26687615",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB26687615",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_934875-MLA99588875934_122025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_934875-MLA99588875934_122025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -793,7 +793,7 @@
       "identificacao": "MLB53222545",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB53222545",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_801828-MLA115739959462_092026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_801828-MLA115739959462_092026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -807,7 +807,7 @@
       "identificacao": "MLB10892513",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB10892513",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_661364-MLA118230540914_102026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_661364-MLA118230540914_102026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -821,7 +821,7 @@
       "identificacao": "MLB28765604",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB28765604",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_621555-MLA114663974288_082026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_621555-MLA114663974288_082026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -835,7 +835,7 @@
       "identificacao": "MLB36357048",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB36357048",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_935554-MLA75932190124_042024-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_935554-MLA75932190124_042024-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -849,7 +849,7 @@
       "identificacao": "MLB65374941",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB65374941",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_941738-MLA106814881195_022026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_941738-MLA106814881195_022026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -863,7 +863,7 @@
       "identificacao": "MLB45167592",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB45167592",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_843617-MLA100060322615_122025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_843617-MLA100060322615_122025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -877,7 +877,7 @@
       "identificacao": "MLB38539991",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB38539991",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_694616-MLU77879236235_072024-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_694616-MLU77879236235_072024-B.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -891,7 +891,7 @@
       "identificacao": "MLB31394696",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB31394696",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_800183-MLA118277656550_102026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_800183-MLA118277656550_102026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -905,7 +905,7 @@
       "identificacao": "MLB26908451",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB26908451",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_796573-MLU78868626071_092024-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_796573-MLU78868626071_092024-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -919,7 +919,7 @@
       "identificacao": "MLB55945060",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB55945060",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_818860-MLA111910223918_062026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_818860-MLA111910223918_062026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -933,7 +933,7 @@
       "identificacao": "MLB27398239",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB27398239",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_625409-MLA112629191862_062026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_625409-MLA112629191862_062026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -947,7 +947,7 @@
       "identificacao": "MLB37821126",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB37821126",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_659633-MLA117032776949_092026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_659633-MLA117032776949_092026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -961,7 +961,7 @@
       "identificacao": "MLB24109769",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB24109769",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_917191-MLA104241724394_012026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_917191-MLA104241724394_012026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -975,7 +975,7 @@
       "identificacao": "MLB65976531",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB65976531",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_812015-MLA107655219735_022026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_812015-MLA107655219735_022026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -989,7 +989,7 @@
       "identificacao": "MLB18184912",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB18184912",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_939898-MLA99475703434_112025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_939898-MLA99475703434_112025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -1003,7 +1003,7 @@
       "identificacao": "MLB47816179",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB47816179",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_885756-MLA96139099845_102025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_885756-MLA96139099845_102025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -1017,7 +1017,7 @@
       "identificacao": "MLB63316009",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB63316009",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_843334-MLA101821298815_122025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_843334-MLA101821298815_122025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -1031,7 +1031,7 @@
       "identificacao": "MLB22684637",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB22684637",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_764223-MLA113633780762_072026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_764223-MLA113633780762_072026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -1045,7 +1045,7 @@
       "identificacao": "MLB66141214",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB66141214",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_633703-MLA120091503725_102026-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_633703-MLA120091503725_102026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -1059,7 +1059,7 @@
       "identificacao": "MLB48810551",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB48810551",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_992849-MLA100187157773_122025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_992849-MLA100187157773_122025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -1073,7 +1073,7 @@
       "identificacao": "MLB36059609",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB36059609",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_835583-MLU75771913004_042024-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_835583-MLU75771913004_042024-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -1087,7 +1087,7 @@
       "identificacao": "MLB57081243",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB57081243",
       "variacao": "produto de catálogo do ML (/p/): variação fixada pela página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_2X_667226-MLA96871260244_112025-AB.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_667226-MLA96871260244_112025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa)",
       "autorizacao": "condicional",
       "condicao": {
@@ -1101,7 +1101,7 @@
       "identificacao": "MLB43995668",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB43995668",
       "variacao": "Kindle 11ª geração, modelo 2024, 16 GB, cor Matcha verde-clara",
-      "url": "https://http2.mlstatic.com/D_Q_NP_914935-MLA99908788727_112025-R.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_914935-MLA99908788727_112025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
       "autorizacao": "condicional",
       "condicao": {
@@ -1115,7 +1115,7 @@
       "identificacao": "MLB44031857",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB44031857",
       "variacao": "Kindle Paperwhite 12ª geração, modelo 2024, 16 GB, cor preta",
-      "url": "https://http2.mlstatic.com/D_Q_NP_722238-MLA99937748883_112025-R.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_722238-MLA99937748883_112025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
       "autorizacao": "condicional",
       "condicao": {
@@ -1140,7 +1140,7 @@
       "identificacao": "MLB19325384",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB19325384",
       "variacao": "Egeo Bomb Black, catálogo MLB19325384",
-      "url": "https://http2.mlstatic.com/D_Q_NP_725580-MLA84545221476_052025-R.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_725580-MLA84545221476_052025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
       "autorizacao": "condicional",
       "condicao": {
@@ -1154,7 +1154,7 @@
       "identificacao": "MLB25553004",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB25553004",
       "variacao": "Yara Tous, eau de parfum, 100 ml",
-      "url": "https://http2.mlstatic.com/D_Q_NP_631657-MLU75597051920_042024-R.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_631657-MLU75597051920_042024-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
       "autorizacao": "condicional",
       "condicao": {
@@ -1168,7 +1168,7 @@
       "identificacao": "MLB47793257",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB47793257",
       "variacao": "Quick Flip 710 ml, cor preta",
-      "url": "https://http2.mlstatic.com/D_Q_NP_744777-MLA118142201652_102026-R.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_744777-MLA118142201652_102026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
       "autorizacao": "condicional",
       "condicao": {
@@ -1182,7 +1182,7 @@
       "identificacao": "MLB24221867",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB24221867",
       "variacao": "Quick Flip 710 ml, cor branco polar",
-      "url": "https://http2.mlstatic.com/D_Q_NP_699984-MLA119782608699_102026-R.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_699984-MLA119782608699_102026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
       "autorizacao": "condicional",
       "condicao": {
@@ -1196,7 +1196,7 @@
       "identificacao": "MLB33997846",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB33997846",
       "variacao": "DualSense branco para PlayStation 5",
-      "url": "https://http2.mlstatic.com/D_Q_NP_948051-MLA119960877876_112026-R.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_948051-MLA119960877876_112026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
       "autorizacao": "condicional",
       "condicao": {
@@ -1210,7 +1210,7 @@
       "identificacao": "MLB17489277",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB17489277",
       "variacao": "LEGO Classic 10713, 213 peças",
-      "url": "https://http2.mlstatic.com/D_Q_NP_678645-MLA99447823800_112025-R.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_678645-MLA99447823800_112025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
       "autorizacao": "condicional",
       "condicao": {
@@ -1224,7 +1224,7 @@
       "identificacao": "MLB22621537",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB22621537",
       "variacao": "LEGO Creator 31134, ônibus espacial",
-      "url": "https://http2.mlstatic.com/D_Q_NP_902000-MLA99475406048_112025-R.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_902000-MLA99475406048_112025-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
       "autorizacao": "condicional",
       "condicao": {
@@ -1238,7 +1238,7 @@
       "identificacao": "MLB44924987",
       "anuncio": "https://www.mercadolivre.com.br/p/MLB44924987",
       "variacao": "Havaianas Top liso; numeração escolhida no anúncio",
-      "url": "https://http2.mlstatic.com/D_Q_NP_788344-MLA117824570746_102026-R.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_788344-MLA117824570746_102026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
       "autorizacao": "condicional",
       "condicao": {
@@ -1252,7 +1252,7 @@
       "identificacao": "MLBU5640012725",
       "anuncio": "https://www.mercadolivre.com.br/up/MLBU5640012725",
       "variacao": "Olympikus Corre 4; numeração e cor escolhidas na página",
-      "url": "https://http2.mlstatic.com/D_Q_NP_699183-MLB120144180071_102026-R-tenis-olympikus-corre-4.webp",
+      "url": "https://http2.mlstatic.com/D_NQ_NP_2X_699183-MLB120144180071_102026-F.webp",
       "fonte": "Central de Afiliados e Criadores do Mercado Livre (ferramenta oficial do Programa); hotlink no CDN http2.mlstatic.com, sem rehospedar",
       "autorizacao": "condicional",
       "condicao": {

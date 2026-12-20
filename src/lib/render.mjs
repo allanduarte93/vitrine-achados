@@ -813,7 +813,7 @@ export const paginaGuia = ({ config, guia, itens, outrosGuias = [] }) => {
       ${secoes}
       ${tabela}
       ${guia.perguntas?.length ? `<section aria-labelledby="t-guia-faq"><h2 id="t-guia-faq">Perguntas frequentes</h2><div class="faq">${guia.perguntas.map((q) => `<details><summary>${esc(q.pergunta)}</summary><p>${esc(q.resposta)}</p></details>`).join("")}</div></section>` : ""}
-      ${guia.fontes?.length ? `<section aria-labelledby="t-guia-fontes"><h2 id="t-guia-fontes">Fontes consultadas</h2><ul class="fontes">${guia.fontes.map((f) => `<li><a href="${esc(f.url)}" rel="nofollow noopener" target="_blank">${esc(f.titulo)}</a></li>`).join("")}</ul></section>` : ""}
+      ${guia.fontes?.length ? `<section aria-labelledby="t-guia-fontes"><h2 id="t-guia-fontes">Fontes consultadas</h2><ul class="fontes">${guia.fontes.map((f) => (f.url ? `<li><a href="${esc(f.url)}" rel="nofollow noopener" target="_blank">${esc(f.titulo)}</a></li>` : `<li>${esc(f.titulo)}</li>`)).join("")}</ul></section>` : ""}
     </div>
     ${atalhoFim}
     ${itens.every(({ p }) => (guia.secoes || []).some((sec) => sec.produto === p.id)) ? "" : `<section class="secao" aria-labelledby="t-guia-prod"><div class="secao-cab"><h2 id="t-guia-prod">Produtos citados neste guia</h2></div>
