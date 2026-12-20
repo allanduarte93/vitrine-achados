@@ -1,6 +1,6 @@
 {
   "nomeSite": "Vitrine Achados",
-  "descricaoSite": "Produtos populares da Amazon, do Mercado Livre e da Shopee em um só lugar, com links conferidos e comparação entre lojas quando é o mesmo produto.",
+  "descricaoSite": "Portal editorial de reviews, comparativos e achados conferidos no Mercado Livre, com foto do anúncio e link de afiliado verificado.",
   "siteUrl": "https://allanduarte93.github.io/vitrine-achados",
   "idioma": "pt-BR",
   "afiliados": {
@@ -40,14 +40,14 @@
     "_nota": "Token público do Cloudflare Web Analytics (sem cookies). Também pode vir da variável de repositório CF_WEB_ANALYTICS_TOKEN no workflow Publicar."
   },
   "destaquesHome": {
-    "titulo": "Presentes de Natal 2026",
-    "quando": "até 30 de dezembro de 2026",
-    "texto": "Links conferidos e foto do anúncio. O valor é a partir do preço consultado em 28/11/2026 e pode mudar. Frete e prazo ficam na página da loja.",
+    "titulo": "Presentes de Natal de última hora",
+    "quando": "Natal, Réveillon e verão 2027",
+    "texto": "Links conferidos e foto do anúncio. O valor é referência de consulta e pode mudar no Mercado Livre. Frete e prazo ficam na página da loja.",
     "guias": [
-      { "slug": "presentes-amigo-secreto-ate-50-e-100", "rotulo": "Amigo secreto" },
-      { "slug": "melhores-perfumes-para-presente-de-natal", "rotulo": "Perfumes" },
-      { "slug": "presentes-de-natal-para-quem-joga", "rotulo": "Para quem joga" },
-      { "slug": "presentes-infantis-de-natal", "rotulo": "Infantis" },
+      { "slug": "presentes-de-natal-de-ultima-hora", "rotulo": "Natal de última hora" },
+      { "slug": "guia-definitivo-amigo-secreto", "rotulo": "Amigo secreto" },
+      { "slug": "achados-reveillon-e-verao-2027", "rotulo": "Réveillon e verão" },
+      { "slug": "presentes-para-leitores", "rotulo": "Para quem lê" },
       { "slug": "stanley-quick-flip-vale-a-pena", "rotulo": "Stanley Quick Flip" }
     ],
     "itens": [

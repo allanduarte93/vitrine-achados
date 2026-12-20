@@ -18,6 +18,8 @@ Pesquisa do Cowork (JSON)
 
 Para atualizar produtos, basta editar `data/catalogo.json` ou importar uma nova pesquisa e rodar o build. O código não muda.
 
+Páginas editoriais extras (hubs, comparativos e guias de busca) saem de `data/paginas-seo.json` e de `src/lib/seo.mjs`. O build só publica item com foto verificada e link `meli.la` já conferido.
+
 Pré-visualização com dados fictícios (sai com `noindex` e faixa vermelha): `npm run build:exemplo`, depois `node src/server.mjs --dist dist-exemplo`.
 
 ## Regras que o sistema aplica sozinho

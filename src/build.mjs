@@ -11,7 +11,8 @@ import { mkdirSync, writeFileSync, readFileSync, rmSync, cpSync, existsSync } fr
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { validarCatalogo, somenteConfirmadas, ofertasAtivas, produtoIndexavel, slugify, resumoCatalogo } from "./lib/catalogo.mjs";
-import { layout, paginaInicial, paginaCategoria, paginaProduto, paginaBusca, paginaComoFunciona, paginaSobre, paginaAvisoAfiliados, paginaContato, paginaPrivacidade, pagina404, paginaGuias, paginaGuia } from "./lib/render.mjs";
+import { layout, paginaInicial, paginaCategoria, paginaProduto, paginaBusca, paginaComoFunciona, paginaSobre, paginaAvisoAfiliados, paginaContato, paginaPrivacidade, pagina404, paginaGuias, paginaGuia, paginaHub, paginaComparativo, paginaMapa } from "./lib/render.mjs";
+import { HUBS_SEO, COMPARATIVOS, produtoNoHub, nomeCurto, perfisDoProduto, faixaPreco } from "./lib/seo.mjs";
 import { LOJAS } from "./lib/links.mjs";
 import { canonicalizarCategoria } from "./lib/categorias.mjs";
 import { aplicarRegistroImagens, imagemValida } from "./lib/imagens.mjs";
@@ -96,7 +97,10 @@ export const build = ({ catalogoPath = "data/catalogo.json", saida = "dist", con
   // continuar publicado, o guia inteiro fica de fora (não aponta para página que não existe).
   const porId = new Map(itens.map((x) => [x.p.id, x]));
   const guiasDados = !exemplo && existsSync(resolve(RAIZ, guiasPath)) ? lerJson(guiasPath).guias || [] : [];
-  const guiasComFoto = guiasDados.map((g) => ({
+  const seoPath = "data/paginas-seo.json";
+  const seoDados = !exemplo && existsSync(resolve(RAIZ, seoPath)) ? lerJson(seoPath) : { guias: [], hubs: [] };
+  const guiasSeo = (seoDados.guias || []).map((g) => ({ ...g }));
+  const guiasComFoto = [...guiasDados, ...guiasSeo].map((g) => ({
     ...g,
     produtos: (g.produtos || []).filter((id) => porId.has(id)),
     ...(Array.isArray(g.atalho) ? { atalho: g.atalho.filter((id) => porId.has(id)) } : {}),
@@ -117,11 +121,22 @@ export const build = ({ catalogoPath = "data/catalogo.json", saida = "dist", con
   const guiasDoProduto = (id) => guias.filter((g) => g.produtos.includes(id));
 
   const lojasPublicadas = [...new Set(itens.flatMap((x) => x.ativas.map((o) => o.loja)))];
-  const paginas = []; // {caminho, indexavel}
+  const hubsPublicados = !exemplo
+    ? HUBS_SEO.map((h) => {
+        const meta = (seoDados.hubs || []).find((x) => x[0] === h.slug);
+        return { ...h, nome: meta?.[1] || h.nome, resumo: meta?.[2] || h.nome, itens: itens.filter((x) => produtoNoHub(x.p, h)) };
+      }).filter((h) => h.itens.length)
+    : [];
+  const comparativosPublicados = !exemplo
+    ? COMPARATIVOS.filter((c) => porId.has(c.a) && porId.has(c.b))
+    : [];
+  const hojeBuild = agora.toISOString().slice(0, 10);
+  const paginas = []; // {caminho, indexavel, lastmod, priority}
   const render = (caminho, pagina, indexavel = true) => {
-    const html = layout({ config, caminho, indexavel, exemplo, categorias: navCats, temGuias: guias.length > 0, lojas: lojasPublicadas, ...pagina });
+    const html = layout({ config, caminho, indexavel, exemplo, categorias: navCats, temGuias: guias.length > 0, temMapa: itens.length > 0 && !exemplo, hubs: hubsPublicados, lojas: lojasPublicadas, ...pagina });
     escrever(caminho === "/" ? "index.html" : `${caminho.replace(/^\//, "")}index.html`, html);
-    paginas.push({ caminho, indexavel: indexavel && !exemplo });
+    const priority = caminho === "/" ? "1.0" : caminho.startsWith("/hubs/") || caminho === "/mapa/" ? "0.9" : caminho.startsWith("/guias/") || caminho.startsWith("/comparar/") ? "0.8" : caminho.startsWith("/produto/") || caminho.startsWith("/categoria/") ? "0.7" : "0.4";
+    paginas.push({ caminho, indexavel: indexavel && !exemplo, lastmod: hojeBuild, priority });
   };
 
   const destaquesHome = config.destaquesHome
@@ -139,6 +154,9 @@ export const build = ({ catalogoPath = "data/catalogo.json", saida = "dist", con
   });
   guias.forEach((g) => render(`/guias/${g.slug}/`, paginaGuia({ config, guia: { ...g, secoes: (g.secoes || []).map((sec) => (typeof sec.guia === "string" ? { ...sec, guia: ((o) => (o ? { slug: o.slug, titulo: o.titulo } : null))(guias.find((o) => o.slug === sec.guia)) } : sec)) }, itens: g.produtos.map((id) => porId.get(id)).filter(Boolean), outrosGuias: [...(g.relacionados || []).map((sl) => guias.find((o) => o.slug === sl)).filter(Boolean), ...guias.filter((o) => o.slug !== g.slug && !(g.relacionados || []).includes(o.slug))].slice(0, 4) })));
   if (guias.length) render("/guias/", paginaGuias({ config, guias }));
+  hubsPublicados.forEach((h) => render(`/hubs/${h.slug}/`, paginaHub({ config, hub: h, itens: h.itens, guias: guias.filter((g) => g.produtos.some((id) => h.itens.some((x) => x.p.id === id))).slice(0, 4), outros: hubsPublicados.filter((o) => o.slug !== h.slug) })));
+  comparativosPublicados.forEach((c) => render(`/comparar/${c.slug}/`, paginaComparativo({ config, comp: c, a: porId.get(c.a), b: porId.get(c.b) })));
+  if (itens.length && !exemplo) render("/mapa/", paginaMapa({ config, hubs: hubsPublicados, comparativos: comparativosPublicados, guias, produtos: itens }));
   render("/como-funciona/", paginaComoFunciona({ config }));
   render("/busca/", paginaBusca({ config, categorias: navCats.filter((c) => c.total > 0), ...(lojasPublicadas.length ? { lojas: lojasPublicadas } : {}) }), false);
   render("/sobre/", paginaSobre({ config }));
@@ -152,7 +170,7 @@ export const build = ({ catalogoPath = "data/catalogo.json", saida = "dist", con
   writeFileSync(
     join(out, "sitemap.xml"),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
-      .map((u) => `  <url><loc>${config.siteUrl}${u.caminho}</loc><lastmod>${hoje}</lastmod></url>`)
+      .map((u) => `  <url><loc>${config.siteUrl}${u.caminho}</loc><lastmod>${u.lastmod || hoje}</lastmod><priority>${u.priority || "0.5"}</priority></url>`)
       .join("\n")}\n</urlset>\n`
   );
   // Feed Atom: guias e páginas de produto indexáveis (mais recentes primeiro).
@@ -183,8 +201,11 @@ export const build = ({ catalogoPath = "data/catalogo.json", saida = "dist", con
     return {
       id: p.id,
       nome: p.nome,
+      nomeCurto: nomeCurto(p),
       marca: p.marca || "",
       categoria: p.categoria,
+      perfis: perfisDoProduto(p),
+      faixa: faixaPreco(comPreco.length ? Math.min(...comPreco.map((o) => o.preco)) : null),
       lojas: ativas.map((o) => LOJAS[o.loja].nome),
       categoriaSlug: slugify(p.categoria),
       ...(p.tipo ? { tipo: p.tipo } : {}),
@@ -202,7 +223,12 @@ export const build = ({ catalogoPath = "data/catalogo.json", saida = "dist", con
       ...(p.imagemLinkLoja ? { imagemLink: ativas.find((o) => o.loja === p.imagemLinkLoja)?.url } : {}),
     };
   });
-  writeFileSync(join(out, "busca.json"), JSON.stringify({ base, produtos: indice }));
+  writeFileSync(join(out, "busca.json"), JSON.stringify({
+    base,
+    produtos: indice,
+    guias: guias.map((g) => ({ slug: g.slug, titulo: g.titulo, resumo: g.resumo, url: `${base}/guias/${g.slug}/` })),
+    hubs: hubsPublicados.map((h) => ({ slug: h.slug, nome: h.nome, url: `${base}/hubs/${h.slug}/` })),
+  }));
 
   return {
     paginas: paginas.length,

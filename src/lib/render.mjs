@@ -6,6 +6,7 @@ import { LOJAS } from "./links.mjs";
 import { slugify } from "./catalogo.mjs";
 import { imagemValida } from "./imagens.mjs";
 import { icone, iconeCategoria, TONS, marcaSvg, heroSvg, comparaSvg } from "./icones.mjs";
+import { nomeCurto, perfisDoProduto, faixaPreco, tituloProduto, descricaoProduto, montarRevisao, tituloUnico, descricaoUnica, ATUALIZADO_EM } from "./seo.mjs";
 
 export const esc = (s) =>
   String(s ?? "")
@@ -86,8 +87,10 @@ const ancoraFoto = (p, ativas, detalhe, miolo) => {
 
 /* ---------------- Layout ---------------- */
 
-export const layout = ({ config, titulo, descricao, caminho, conteudo, jsonld = [], indexavel = true, exemplo = false, categorias = [], temGuias = false, lojas = [], ogType = "website" }) => {
+export const layout = ({ config, titulo, descricao, caminho, conteudo, jsonld = [], indexavel = true, exemplo = false, categorias = [], temGuias = false, temMapa = false, hubs = [], lojas = [], ogType = "website" }) => {
   const url = `${config.siteUrl}${caminho}`;
+  titulo = tituloUnico(titulo);
+  descricao = descricaoUnica(descricao);
   const robots = indexavel && !exemplo ? "index, follow" : "noindex, follow";
   const og = `${config.siteUrl}/assets/og-image.png`;
   const navCategorias = categorias.length
@@ -123,6 +126,7 @@ export const layout = ({ config, titulo, descricao, caminho, conteudo, jsonld = 
 <meta name="twitter:title" content="${esc(titulo)}">
 <meta name="twitter:description" content="${esc(descricao)}">
 <meta name="twitter:image" content="${esc(og)}">
+<meta name="twitter:url" content="${esc(url)}">
 <meta name="theme-color" content="#14215a">
 ${config.verificacao?.google ? `<meta name="google-site-verification" content="${esc(config.verificacao.google)}">` : ""}
 ${config.verificacao?.bing ? `<meta name="msvalidate.01" content="${esc(config.verificacao.bing)}">` : ""}
@@ -142,14 +146,16 @@ ${lojas.length ? `<div class="faixa-pub"><div class="container"><strong>Publicid
 <header class="cab">
   <div class="container cab-topo">
     <a class="logo" href="/" aria-label="${esc(config.nomeSite)}: página inicial">${marcaSvg(40)}<span class="logo-txt"><b>vitrine</b><span>achados</span></span></a>
-    <form class="busca" action="/busca/" method="get" role="search">
-      <label class="sr" for="q">Buscar produtos</label>
-      <input id="q" name="q" type="search" placeholder="Busque por produto, marca ou categoria" autocomplete="off" enterkeyhint="search">
+    <form class="busca" action="/busca/" method="get" role="search" data-busca-instantanea>
+      <label class="sr" for="q">Buscar produtos e guias</label>
+      <input id="q" name="q" type="search" placeholder="Busque produto ou guia" autocomplete="off" enterkeyhint="search" aria-autocomplete="list" aria-controls="busca-sugestoes">
       <button type="submit" aria-label="Buscar">${icone("busca", { tamanho: 20 })}</button>
+      <div id="busca-sugestoes" class="busca-sugestoes" hidden role="listbox" aria-label="Sugestões da busca"></div>
     </form>
     <nav class="cab-links" aria-label="Atalhos">
       ${temGuias ? `<a href="/guias/" aria-label="Guias de compra">${icone("lupaCheck", { tamanho: 18 })}<span>Guias</span></a>` : ""}
-      <a href="/como-funciona/" aria-label="Como funciona">${icone("info", { tamanho: 18 })}<span>Como funciona</span></a>
+      ${temMapa ? `<a href="/mapa/" aria-label="Mapa editorial">${icone("lupaCheck", { tamanho: 18 })}<span>Mapa</span></a>` : ""}
+      <a href="/sobre/" aria-label="Sobre e metodologia">${icone("info", { tamanho: 18 })}<span>Sobre</span></a>
     </nav>
   </div>
   ${navCategorias}
@@ -177,7 +183,9 @@ ${conteudo}
       <div>
         <h3>Institucional</h3>
         <ul>
-          <li><a href="/sobre/">Sobre nós</a></li>
+          <li><a href="/sobre/">Sobre e metodologia</a></li>
+          ${temMapa ? `<li><a href="/mapa/">Mapa editorial</a></li>` : ""}
+          ${hubs.slice(0, 4).map((h) => `<li><a href="/hubs/${esc(h.slug)}/">${esc(h.nome)}</a></li>`).join("")}
           <li><a href="/aviso-de-afiliados/">Aviso de afiliados</a></li>
           <li><a href="/contato/">Contato</a></li>
           <li><a href="/privacidade/">Privacidade</a></li>
@@ -222,16 +230,20 @@ export const cardProduto = (p, ativas) => {
   const acao = unica
     ? botaoOferta(unica, p.id)
     : `<a class="btn btn-prim" href="${detalhe}">Comparar ${ativas.length} lojas</a>`;
-  return `<article class="card com-foto" data-filtravel data-produto="${esc(p.id)}" data-lojas="${ativas.map((o) => o.loja).join(" ")}" data-preco="${menor ? menor.preco : ""}" data-nome="${esc(p.nome.toLowerCase())}" data-categoria="${esc(slugify(p.categoria))}">
+  const resumo = (p.pontosChave || []).slice(0, 2);
+  const faixa = faixaPreco(menor?.preco);
+  return `<article class="card com-foto" data-filtravel data-produto="${esc(p.id)}" data-lojas="${ativas.map((o) => o.loja).join(" ")}" data-preco="${menor ? menor.preco : ""}" data-faixa="${esc(faixa)}" data-perfil="${esc(perfisDoProduto(p).join(" "))}" data-nome="${esc(p.nome.toLowerCase())}" data-categoria="${esc(slugify(p.categoria))}">
   ${ancoraFoto(p, ativas, detalhe, `${imagemProduto(p, 40, { compacto: true })}${ativas.length > 1 ? `<span class="selo-lojas">${icone("comparar", { tamanho: 14 })}${ativas.length} lojas</span>` : ""}`)}
   <div class="card-corpo">
     <span class="card-cat">${esc(p.categoria)}</span>
-    <h3><a href="${detalhe}">${esc(p.nome)}</a></h3>
+    <h3><a href="${detalhe}">${esc(nomeCurto(p))}</a></h3>
     ${p.marca ? `<span class="card-marca">${esc(p.marca)}</span>` : ""}
-    ${menor ? `<span class="card-preco">${htmlPreco(menor)}</span>` : ""}
+    ${resumo.length ? `<ul class="card-pontos">${resumo.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
+    ${menor ? `<span class="card-preco">${htmlPreco(menor)}</span>` : `<span class="card-preco"><small>Confira o preço atualizado no Mercado Livre</small></span>`}
+    <p class="aviso-preco">O preço pode variar no Mercado Livre.</p>
     <p class="card-loja">${unica ? `${marcaLoja(unica.loja)}<span>compra concluída na loja</span>` : `${ativas.map((o) => marcaLoja(o.loja)).join("")}`}</p>
     ${acao}
-    ${unica ? `<a class="card-detalhes" href="${detalhe}">Detalhes do produto</a>` : ""}
+    ${unica ? `<a class="card-detalhes" href="${detalhe}">Ler a análise</a>` : ""}
   </div>
 </article>`;
 };
@@ -256,6 +268,16 @@ const blocoComoFunciona = () => `<ol class="passos">
   <li class="passo"><span class="bolha">${icone("comparar", { tamanho: 26 })}</span><h3>Você confere</h3><p>Leia o resumo e os pontos principais tirados do anúncio oficial e, quando o mesmo item está em mais de uma loja, compare onde comprar.</p></li>
   <li class="passo"><span class="bolha">${icone("loja", { tamanho: 26 })}</span><h3>Compra na loja</h3><p>O botão leva direto à página do produto na loja. Preço final, pagamento e entrega são conferidos e feitos com a loja.</p></li>
 </ol>`;
+
+const trilhaInterna = (nome) => `<div class="container"><nav class="trilha" aria-label="Trilha"><a href="/">Início</a> › <span>${esc(nome)}</span></nav></div>`;
+const jsonLdTrilha = (config, nome, caminho) => ({
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Início", item: `${config.siteUrl}/` },
+    { "@type": "ListItem", position: 2, name: nome, item: `${config.siteUrl}${caminho}` },
+  ],
+});
 
 const cabPagina = ({ titulo, sub, icn = "info", tom = ["#ffe7dc", "#c2410c"] }) => `<section class="cab-pagina"><div class="container cab-pagina-in">
   <span class="bolha" style="background:${tom[0]};color:${tom[1]}">${icone(icn, { tamanho: 30 })}</span>
@@ -413,8 +435,8 @@ ${secaoCompara}
   const conteudoComercial = `
 <section class="hero hero-compacto"><div class="container hero-grade">
   <div>
-    <h1>Presentes de Natal conferidos. <em>Você compra direto na loja.</em></h1>
-    <p class="hero-sub">Produtos ${listaHero} com link oficial verificado${comFoto ? ", fotos autorizadas" : ""} e o essencial de cada anúncio. A ${esc(config.nomeSite)} recomenda; pagamento e entrega são feitos pela loja.</p>
+    <h1>Reviews e achados conferidos. <em>Você compra direto na loja.</em></h1>
+    <p class="hero-sub">Portal editorial com análises, comparativos e guias. Produtos ${listaHero} com link oficial verificado${comFoto ? ", fotos autorizadas" : ""} e o essencial de cada anúncio. Pagamento e entrega são feitos pela loja.</p>
     <div class="hero-acoes">
       <a class="btn btn-prim" href="${destaquesHome?.itens?.length ? "#t-bf" : comFotoItens.length ? "#t-destaques" : "#t-categorias"}">Ver os achados ${icone("seta", { tamanho: 18 })}</a>
       ${guias.length ? `<a class="btn btn-sec" href="/guias/">Guias de compra</a>` : ""}
@@ -438,9 +460,22 @@ ${destaquesHome?.itens?.length ? `<section class="secao secao-bf" aria-labelledb
   <p class="aviso-botoes">${esc(AVISO_CURTO)}${destaquesHome.itens.some(({ ativas }) => ativas.some((o) => o.loja === "amazon")) ? ` ${esc(declaracaoAmazon(config))}` : ""}</p>
 </div></section>` : ""}
 
-${secaoVitrine}
+<section class="secao" aria-labelledby="t-filtrar"><div class="container">
+  <div class="secao-cab"><div><p class="sobretitulo">Descoberta</p><h2 id="t-filtrar">Filtrar a vitrine</h2><p>Categoria, faixa de preço de referência, perfil de uso e ordem. O valor pode variar no Mercado Livre.</p></div><a class="btn btn-sec" href="/busca/">Ver os ${vitrine.length} na busca ${icone("seta", { tamanho: 18 })}</a></div>
+  ${barraFiltros(comFotoItens.length ? comFotoItens : vitrine.slice(0, 12), { categorias: true })}
+  <div class="grade-prod" data-grade-filtro>${(comFotoItens.length ? comFotoItens : vitrine.slice(0, 12)).map(({ p, ativas }) => cardProduto(p, ativas)).join("")}</div>
+  <p class="vazio" data-filtro-vazio hidden>Nenhum produto desta seleção combina com os filtros. Ajuste a faixa ou abra a busca.</p>
+</div></section>
 
 ${secaoGuias}
+
+<section class="secao" aria-labelledby="t-metodo"><div class="container">
+  <div class="faixa-transparencia">
+    <span class="bolha">${icone("escudo", { tamanho: 28 })}</span>
+    <div><h2>Como escolhemos os achados</h2><p>Só entra produto com foto verificada e link de afiliado conferido. Não publicamos nota de cliente nem preço travado. Atualizado em ${ATUALIZADO_EM.split("-").reverse().join("/")}.</p></div>
+    <a class="btn btn-sec" href="/sobre/">Sobre e metodologia</a>
+  </div>
+</div></section>
 
 <section class="secao" aria-labelledby="t-categorias"><div class="container">
   <div class="secao-cab"><div><h2 id="t-categorias">Categorias populares</h2><p>Navegue pelas categorias com produtos conferidos.</p></div></div>
@@ -454,8 +489,8 @@ ${secaoGuias}
   const conteudo = temProdutos ? conteudoComercial : conteudoInstitucional;
 
   return {
-    titulo: `${config.nomeSite}: os achados mais procurados ${listaHero}`,
-    descricao: `Produtos populares ${listaHero} em um só lugar, com links conferidos${lojasHero.length > 1 ? " e comparação entre lojas quando é o mesmo produto" : ""}.`,
+    titulo: "Reviews e achados conferidos | Vitrine Achados",
+    descricao: descricaoUnica(`Reviews, comparativos e guias de compra ${listaHero}, com foto do anúncio, link conferido e aviso claro de afiliado. Preço pode variar na loja.`),
     conteudo,
     jsonld: [
       { "@context": "https://schema.org", "@type": "WebSite", name: config.nomeSite, url: `${config.siteUrl}/`, inLanguage: "pt-BR",
@@ -480,8 +515,10 @@ const barraFiltros = (itens, { categorias = false } = {}) => {
   const cats = categorias ? [...new Map(itens.map(({ p }) => [slugify(p.categoria), p.categoria])).entries()] : [];
   return `<form class="barra-filtros" data-filtros hidden>
   ${cats.length > 1 ? `<label class="filtro-cat">Categoria <select name="categoria"><option value="">Todas</option>${cats.map(([slug, nome]) => `<option value="${esc(slug)}">${esc(nome)}</option>`).join("")}</select></label>` : ""}
+  <label>Faixa <select name="faixa"><option value="">Todas</option><option value="ate-50">Até R$ 50</option><option value="ate-100">Até R$ 100</option><option value="ate-150">Até R$ 150</option><option value="ate-200">Até R$ 200</option><option value="ate-500">Até R$ 500</option><option value="acima-500">Acima de R$ 500</option><option value="consultar">Consultar na loja</option></select></label>
+  <label>Perfil <select name="perfil"><option value="">Todos</option><option value="presente">Presente</option><option value="leitura">Leitura</option><option value="games">Games</option><option value="corrida">Corrida</option><option value="perfume">Perfume</option><option value="beleza">Beleza</option><option value="infantil">Infantil</option><option value="casa">Casa</option><option value="verao">Verão</option></select></label>
   ${lojas.length > 1 ? `<fieldset class="filtro-lojas"><legend class="sr">Lojas</legend>${lojas.map((l) => `<label class="chip-filtro"><input type="checkbox" name="loja" value="${l}" checked> ${esc(LOJAS[l].nome)}</label>`).join("")}</fieldset>` : lojas.map((l) => `<input type="hidden" name="loja" value="${l}">`).join("")}
-  <label>Ordenar <select name="ordem"><option value="padrao">Com foto primeiro</option><option value="nome">Nome (A-Z)</option></select></label>
+  <label>Ordenar <select name="ordem"><option value="padrao">Destaques</option><option value="nome">Nome (A-Z)</option></select></label>
   <span class="contagem" data-contagem aria-live="polite">${itens.length} ${itens.length === 1 ? "produto" : "produtos"}</span>
 </form>`;
 };
@@ -529,8 +566,8 @@ ${cabPagina({ titulo: esc(categoria.nome), sub: `${itens.length} ${itens.length 
   ${guias.length ? `<section class="secao" aria-labelledby="t-guias-cat"><div class="secao-cab"><h2 id="t-guias-cat">Guias de ${esc(categoria.nome.toLowerCase())}</h2></div><div class="grade-guias">${guias.map(cardGuia).join("")}</div></section>` : ""}
 </div>`;
   return {
-    titulo: `${categoria.nome}: produtos com links conferidos | ${config.nomeSite}`,
-    descricao: intro?.descricao || `Produtos de ${categoria.nome.toLowerCase()} com links conferidos. ${(() => { const l = [...new Set(itens.flatMap(({ ativas }) => ativas.map((o) => o.loja)))]; return `${l.length > 1 ? "Lojas" : "Loja"}: ${listaLojas(l)}.`; })()}`,
+    titulo: tituloUnico(`${categoria.nome}: análises`, "e achados"),
+    descricao: descricaoUnica(intro?.descricao || `Produtos de ${categoria.nome.toLowerCase()} com foto conferida, análise factual e link verificado. O preço pode variar no Mercado Livre.`),
     conteudo,
     jsonld: [
       {
@@ -581,13 +618,10 @@ export const paginaProduto = ({ config, p, ativas, inativas, relacionados, guias
         .join("")}</tbody></table><p class="nota">Preços consultados nas lojas; podem mudar a qualquer momento.</p></section>`
     : "";
   const pontos = (p.pontosChave || []).filter(Boolean);
-  const perguntas = Array.isArray(p.perguntas) ? p.perguntas : [];
+  const revisao = montarRevisao(p);
+  const perguntas = revisao.perguntas;
   const descricao = (p.descricao || "").trim();
-  const lojasPub = [...new Set(ativas.map((o) => o.loja))];
-  const rotuloLojas = `${lojasPub.length > 1 ? "Lojas" : "Loja"}: ${listaLojas(lojasPub)}`;
-  const sufixo = `: onde comprar, com link conferido. ${rotuloLojas}.`;
-  const cabe = 155 - sufixo.length;
-  const metaDesc = descricao ? descricao.slice(0, 155) : `${p.nome.length > cabe ? `${p.nome.slice(0, cabe - 1).trimEnd()}…` : p.nome}${sufixo}`;
+  const metaDesc = descricaoProduto(p);
   const fotoLoja = ofertaDaFoto(p, ativas);
   const fotoHtml = imagemProduto(p, 80, { prioridade: true });
   const blocoFoto = temFoto(p)
@@ -617,10 +651,26 @@ export const paginaProduto = ({ config, p, ativas, inativas, relacionados, guias
     </div>
   </article>
   <div class="texto">
-    ${descricao ? `<section aria-labelledby="t-sobre"><h2 id="t-sobre">Sobre o produto</h2><p>${esc(descricao)}</p></section>` : ""}
-    ${pontos.length ? `<section aria-labelledby="t-pontos"><h2 id="t-pontos">Pontos principais do anúncio oficial</h2><ul class="pontos">${pontos.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>` : ""}
+    <p class="guia-meta">Análise atualizada em ${ATUALIZADO_EM.split("-").reverse().join("/")} · ficha do anúncio, sem nota de cliente</p>
+    ${descricao ? `<section aria-labelledby="t-sobre"><h2 id="t-sobre">${esc(revisao.curto)} vale a pena?</h2><p>${esc(revisao.visao)}</p></section>` : ""}
+    ${pontos.length ? `<section aria-labelledby="t-pontos"><h2 id="t-pontos">Ficha e características conhecidas</h2><ul class="pontos">${pontos.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>` : ""}
+    ${revisao.tabela.length ? `<section aria-labelledby="t-tab-ficha"><h2 id="t-tab-ficha">Tabela da ficha</h2><div class="tabela-rolagem" tabindex="0" role="region" aria-label="Ficha do produto"><table class="tabela-compara"><thead><tr><th>Item</th><th>O que o anúncio informa</th></tr></thead><tbody>${revisao.tabela.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")}</tbody></table></div></section>` : ""}
+    <section class="pros-contras" aria-labelledby="t-pros">
+      <h2 id="t-pros">Prós e contras</h2>
+      <div class="pros-contras-grade">
+        <div class="caixa-pros"><h3>Prós</h3><ul>${revisao.pros.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
+        <div class="caixa-contras"><h3>Contras</h3><ul>${revisao.contras.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
+      </div>
+    </section>
+    <section class="para-quem" aria-labelledby="t-para">
+      <h2 id="t-para">Para quem vale a pena</h2>
+      <ul>${revisao.paraQuem.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+      <h2>Para quem não é indicado</h2>
+      <ul>${revisao.naoIndicado.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+    </section>
     ${tabela}
     ${perguntas.length ? `<section aria-labelledby="t-faq"><h2 id="t-faq">Perguntas frequentes</h2><div class="faq">${perguntas.map((q) => `<details><summary>${esc(q.pergunta)}</summary><p>${esc(q.resposta)}</p></details>`).join("")}</div></section>` : ""}
+    <p class="aviso-preco">Confira o preço atualizado no Mercado Livre. O valor pode variar.</p>
     <p class="fonte">Informações conferidas a partir dos anúncios das lojas${p.fonte ? ` (${esc(p.fonte)})` : ""}. Confirme detalhes, preço e frete na loja antes de comprar.</p>
   </div>
   ${guias.length ? `<section class="secao" aria-labelledby="t-guias-rel"><div class="secao-cab"><h2 id="t-guias-rel">Guias que citam este produto</h2></div><div class="grade-guias">${guias.map(cardGuia).join("")}</div></section>` : ""}
@@ -673,7 +723,16 @@ export const paginaProduto = ({ config, p, ativas, inativas, relacionados, guias
     }));
   }
   jsonld.push(produtoLd);
-  return { titulo: `${p.nome}: onde comprar | ${config.nomeSite}`, descricao: metaDesc, conteudo, jsonld };
+  jsonld.push({
+    "@context": "https://schema.org",
+    "@type": "Review",
+    itemReviewed: { "@type": "Product", name: p.nome },
+    author: { "@type": "Organization", name: config.nomeSite, url: `${config.siteUrl}/` },
+    reviewBody: revisao.visao,
+    datePublished: (p.atualizadoEm || ATUALIZADO_EM).slice(0, 10),
+    publisher: { "@type": "Organization", name: config.nomeSite },
+  });
+  return { titulo: tituloProduto(p), descricao: metaDesc, ogType: "article", conteudo, jsonld };
 };
 
 /* ---------------- Guias editoriais ---------------- */
@@ -689,7 +748,9 @@ export const paginaGuias = ({ config, guias }) => ({
   titulo: `Guias de compra | ${config.nomeSite}`,
   descricao: `Guias e comparativos da ${config.nomeSite} feitos com as informações dos anúncios oficiais, para ajudar a escolher antes de comprar.`,
   conteudo: `${cabPagina({ titulo: "Guias de compra", sub: "Comparativos feitos com as informações dos anúncios oficiais. Sem notas inventadas, sem avaliações de terceiros.", icn: "lupaCheck", tom: ["#e8edff", "#2546b8"] })}
+${trilhaInterna("Guias")}
 <div class="container secao"><div class="grade-guias">${guias.map(cardGuia).join("")}</div></div>`,
+  jsonld: [jsonLdTrilha(config, "Guias", "/guias/")],
 });
 
 export const paginaGuia = ({ config, guia, itens, outrosGuias = [] }) => {
@@ -746,7 +807,7 @@ export const paginaGuia = ({ config, guia, itens, outrosGuias = [] }) => {
       <h1>${esc(guia.titulo)}</h1>
     </header>
     <p class="guia-intro">${esc(guia.introducao)}</p>
-    <p class="guia-meta">Atualizado em ${esc(guia.atualizadoEm)} · ${esc(guia.fonteFatos || "Informações conferidas nos anúncios oficiais")}</p>
+    <p class="guia-meta">Atualizado em ${esc(String(guia.atualizadoEm).slice(0, 10).split("-").reverse().join("/"))} · ${esc(guia.fonteFatos || "Informações conferidas nos anúncios oficiais")}</p>
     ${atalho}
     <div class="texto guia-texto">
       ${secoes}
@@ -799,7 +860,9 @@ export const paginaGuia = ({ config, guia, itens, outrosGuias = [] }) => {
 export const paginaBusca = ({ config, lojas = ["amazon", "mercadolivre", "shopee"], categorias = [] }) => ({
   titulo: `Buscar produtos | ${config.nomeSite}`,
   descricao: `Busque produtos com links conferidos. ${lojas.length > 1 ? "Lojas" : "Loja"}: ${listaLojas(lojas)}.`,
+  jsonld: [jsonLdTrilha(config, "Buscar produtos", "/busca/")],
   conteudo: `${cabPagina({ titulo: "Buscar produtos", sub: "Procure por nome, marca ou categoria entre os produtos com link conferido.", icn: "busca", tom: ["#e8edff", "#2546b8"] })}
+${trilhaInterna("Buscar produtos")}
 <div class="container" style="padding-top:24px">
   <form class="busca-pagina" action="/busca/" method="get" role="search" data-busca>
     <label class="sr" for="q2">Buscar</label>
@@ -819,7 +882,9 @@ export const paginaBusca = ({ config, lojas = ["amazon", "mercadolivre", "shopee
 export const paginaComoFunciona = ({ config }) => ({
   titulo: `Como funciona | ${config.nomeSite}`,
   descricao: `Como a ${config.nomeSite} seleciona produtos, confere links e compara lojas, e como o site se mantém.`,
+  jsonld: [jsonLdTrilha(config, "Como funciona", "/como-funciona/")],
   conteudo: `${cabPagina({ titulo: "Como funciona", sub: "Do achado à loja em três passos, com transparência sobre como o site se mantém.", icn: "lupaCheck" })}
+${trilhaInterna("Como funciona")}
 <div class="container secao" style="padding-top:32px">
   ${blocoComoFunciona()}
   <div class="texto">
@@ -834,16 +899,25 @@ export const paginaComoFunciona = ({ config }) => ({
 });
 
 export const paginaSobre = ({ config }) => ({
-  titulo: `Sobre | ${config.nomeSite}`,
-  descricao: `O que é a ${config.nomeSite}, como escolhemos os produtos e como o site se mantém.`,
-  conteudo: `${cabPagina({ titulo: `Sobre a ${esc(config.nomeSite)}`, sub: "Um portal de descoberta de produtos: indicamos, você compra na loja.", icn: "etiqueta" })}
+  titulo: tituloUnico("Sobre e metodologia", "Vitrine Achados"),
+  descricao: descricaoUnica(`Como a ${config.nomeSite} escolhe os achados, confere links e fotos, e por que não publica nota de cliente nem preço travado.`),
+  jsonld: [jsonLdTrilha(config, "Sobre e metodologia", "/sobre/")],
+  conteudo: `${cabPagina({ titulo: "Sobre e metodologia", sub: "Portal editorial de reviews e achados: indicamos, você compra na loja.", icn: "etiqueta" })}
+${trilhaInterna("Sobre e metodologia")}
 <div class="container secao texto" style="padding-top:24px">
-  <p>A ${esc(config.nomeSite)} reúne produtos populares da Amazon, do Mercado Livre e da Shopee em um só lugar, para ajudar quem já sabe o que quer comprar a encontrar a oferta e a loja certas mais rápido.</p>
+  <p>A ${esc(config.nomeSite)} reúne análises, comparativos e guias de produtos com link conferido, para ajudar quem pesquisa no Brasil a decidir com a ficha na mão.</p>
+  <h2>Como escolhemos os achados</h2>
+  <ul>
+    <li>Só publicamos produto com foto verificada e link de afiliado conferido.</li>
+    <li>O texto organiza o que o anúncio informa. Não inventamos teste pessoal nem nota de cliente.</li>
+    <li>Preço, quando aparece, é referência de consulta e pode variar no Mercado Livre.</li>
+    <li>Produto sem foto aprovada fica fora da vitrine, da busca e das listas.</li>
+  </ul>
   <h2>O que fazemos</h2>
   <ul>
-    <li>Selecionamos produtos procurados nas três lojas.</li>
-    <li>Conferimos cada link antes de publicar.</li>
-    <li>Mostramos em quais lojas o produto está e, quando é o mesmo item, comparamos.</li>
+    <li>Selecionamos produtos procurados e conferimos cada link antes de publicar.</li>
+    <li>Escrevemos análises, comparativos e guias com os fatos da ficha.</li>
+    <li>Mostramos a loja de destino com o nome escrito no botão.</li>
   </ul>
   <h2>O que não fazemos</h2>
   <p>${esc(NAO_SOMOS_LOJA)} Também não publicamos avaliações, notas ou números de vendas, e não temos parceria oficial com as lojas${programasConfirmados(config).length ? " além dos programas de afiliados" : ""}.</p>
@@ -859,7 +933,9 @@ export const paginaSobre = ({ config }) => ({
 export const paginaAvisoAfiliados = ({ config }) => ({
   titulo: `Aviso de afiliados | ${config.nomeSite}`,
   descricao: `Como a ${config.nomeSite} trabalha com links de afiliado e como isso afeta você.`,
+  jsonld: [jsonLdTrilha(config, "Aviso de afiliados", "/aviso-de-afiliados/")],
   conteudo: `${cabPagina({ titulo: "Aviso de afiliados", sub: "Transparência sobre como ganhamos dinheiro.", icn: "escudo", tom: ["#e3f6ec", "#0f7a4a"] })}
+${trilhaInterna("Aviso de afiliados")}
 <div class="container secao texto" style="padding-top:24px">
   <div class="caixa">
     <p style="margin-top:0">${esc(AVISO_CURTO)}</p>
@@ -886,7 +962,9 @@ export const paginaContato = ({ config }) => {
   return {
     titulo: `Contato | ${config.nomeSite}`,
     descricao: `Como falar com a ${config.nomeSite}.`,
+    jsonld: [jsonLdTrilha(config, "Contato", "/contato/")],
     conteudo: `${cabPagina({ titulo: "Contato", sub: "Avise sobre links quebrados, informações desatualizadas ou fale sobre parcerias.", icn: "mensagem", tom: ["#e8edff", "#2546b8"] })}
+${trilhaInterna("Contato")}
 <div class="container secao texto" style="padding-top:24px">
   <div class="cartoes-contato">${cartoes}</div>
   <h2>Sobre pedidos e entregas</h2>
@@ -898,7 +976,9 @@ export const paginaContato = ({ config }) => {
 export const paginaPrivacidade = ({ config }) => ({
   titulo: `Privacidade | ${config.nomeSite}`,
   descricao: `Política de privacidade da ${config.nomeSite}.`,
+  jsonld: [jsonLdTrilha(config, "Privacidade", "/privacidade/")],
   conteudo: `${cabPagina({ titulo: "Privacidade", sub: "O que coletamos (quase nada) e como tratamos.", icn: "cadeado", tom: ["#eef1f5", "#3b4a63"] })}
+${trilhaInterna("Privacidade")}
 <div class="container secao texto" style="padding-top:24px">
   <h2>Resumo</h2>
   <ul>
@@ -924,4 +1004,102 @@ export const pagina404 = ({ config }) => ({
   descricao: "Página não encontrada.",
   conteudo: `${cabPagina({ titulo: "Página não encontrada", sub: "O endereço pode ter mudado. Que tal começar pela página inicial ou pela busca?", icn: "busca" })}
 <div class="container secao"><a class="btn btn-prim" href="/">Ir para o início</a> <a class="btn btn-sec" href="/busca/">Buscar produtos</a></div>`,
+});
+
+export const paginaHub = ({ config, hub, itens, guias = [], outros = [] }) => {
+  const perguntas = [
+    { pergunta: `O que entra no hub ${hub.nome}?`, resposta: `Só produtos com foto verificada e link conferido que combinam com ${hub.nome.toLowerCase()}.` },
+    { pergunta: "O preço do hub é o valor final?", resposta: "Não. Quando aparece, é referência de consulta e pode variar no Mercado Livre." },
+  ];
+  return {
+    titulo: tituloUnico(`${hub.nome}: guia e análises`, "2026"),
+    descricao: descricaoUnica(`${hub.resumo} Produtos com foto conferida, análises e links verificados. O preço pode variar no Mercado Livre.`),
+    conteudo: `${cabPagina({ titulo: esc(hub.nome), sub: esc(hub.resumo), icn: "etiqueta" })}
+<div class="container">
+  <nav class="trilha" aria-label="Trilha"><a href="/">Início</a> › <a href="/mapa/">Mapa</a> › <span>${esc(hub.nome)}</span></nav>
+  <div class="texto"><p>${esc(hub.resumo)} Esta página pilar reúne as análises da vitrine para quem pesquisa ${esc(hub.nome.toLowerCase())} no Brasil. Cada card leva à análise e ao anúncio conferido.</p></div>
+  ${barraFiltros(itens, { categorias: true })}
+  ${vitrineMista(itens)}
+  <p class="aviso-botoes">${esc(AVISO_CURTO)}</p>
+  ${guias.length ? `<section class="secao"><div class="secao-cab"><h2>Guias deste tema</h2></div><div class="grade-guias">${guias.map(cardGuia).join("")}</div></section>` : ""}
+  ${outros.length ? `<section class="secao"><div class="secao-cab"><h2>Outros hubs</h2></div><ul class="lista-mapa">${outros.map((h) => `<li><a href="/hubs/${esc(h.slug)}/">${esc(h.nome)}</a></li>`).join("")}</ul></section>` : ""}
+  <section class="secao"><h2>Perguntas frequentes</h2><div class="faq">${perguntas.map((q) => `<details><summary>${esc(q.pergunta)}</summary><p>${esc(q.resposta)}</p></details>`).join("")}</div></section>
+</div>`,
+    jsonld: [
+      { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Início", item: `${config.siteUrl}/` },
+        { "@type": "ListItem", position: 2, name: "Mapa editorial", item: `${config.siteUrl}/mapa/` },
+        { "@type": "ListItem", position: 3, name: hub.nome, item: `${config.siteUrl}/hubs/${hub.slug}/` },
+      ] },
+      { "@context": "https://schema.org", "@type": "ItemList", name: hub.nome, itemListElement: itens.map(({ p }, i) => ({ "@type": "ListItem", position: i + 1, name: p.nome, url: `${config.siteUrl}/produto/${p.id}/` })) },
+      { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: perguntas.map((q) => ({ "@type": "Question", name: q.pergunta, acceptedAnswer: { "@type": "Answer", text: q.resposta } })) },
+    ],
+  };
+};
+
+export const paginaComparativo = ({ config, comp, a, b }) => {
+  const perguntas = [
+    { pergunta: `${comp.titulo}: qual escolher?`, resposta: `Depende do uso. Este comparativo organiza ${comp.foco}. Leia as duas análises e confira o anúncio de cada um.` },
+    { pergunta: "Os dois links são conferidos?", resposta: "Sim. Cada botão abre o anúncio meli.la já verificado no catálogo." },
+  ];
+  const linha = (x) => `<div class="comp-lado">${cardProduto(x.p, x.ativas)}<p><a href="/produto/${esc(x.p.id)}/">Ler a análise de ${esc(nomeCurto(x.p))}</a></p></div>`;
+  return {
+    titulo: tituloUnico(comp.titulo, "comparativo"),
+    descricao: descricaoUnica(`${comp.titulo}: ${comp.foco}. Comparativo factual com fotos conferidas e links do Mercado Livre. O preço pode variar.`),
+    ogType: "article",
+    conteudo: `<div class="container">
+  <nav class="trilha" aria-label="Trilha"><a href="/">Início</a> › <a href="/mapa/">Mapa</a> › <span>${esc(comp.titulo)}</span></nav>
+  <article class="guia">
+    <header class="guia-cab"><p class="sobretitulo">Comparativo</p><h1>${esc(comp.titulo)}</h1></header>
+    <p class="guia-intro">Este comparativo coloca lado a lado dois anúncios já conferidos. O foco é ${esc(comp.foco)}. Não há nota de cliente nem vencedor inventado. A escolha depende do uso e do que cada ficha informa.</p>
+    <p class="guia-meta">Atualizado em ${ATUALIZADO_EM.split("-").reverse().join("/")}</p>
+    <div class="comp-grade">${linha(a)}${linha(b)}</div>
+    <div class="texto">
+      <h2>Lado a lado</h2>
+      <div class="tabela-rolagem" tabindex="0" role="region" aria-label="Comparativo"><table class="tabela-compara"><thead><tr><th>Ponto</th><th>${esc(nomeCurto(a.p))}</th><th>${esc(nomeCurto(b.p))}</th></tr></thead><tbody>
+        <tr><th scope="row">Marca</th><td>${esc(a.p.marca || "—")}</td><td>${esc(b.p.marca || "—")}</td></tr>
+        <tr><th scope="row">Tipo</th><td>${esc(a.p.tipo || a.p.categoria)}</td><td>${esc(b.p.tipo || b.p.categoria)}</td></tr>
+        <tr><th scope="row">Destaque da ficha</th><td>${esc((a.p.pontosChave || [])[0] || "Ver análise")}</td><td>${esc((b.p.pontosChave || [])[0] || "Ver análise")}</td></tr>
+        <tr><th scope="row">Segundo ponto</th><td>${esc((a.p.pontosChave || [])[1] || "Ver análise")}</td><td>${esc((b.p.pontosChave || [])[1] || "Ver análise")}</td></tr>
+      </tbody></table></div>
+      <h2>Como decidir</h2>
+      <p>Leia a análise de ${esc(nomeCurto(a.p))} e a de ${esc(nomeCurto(b.p))}. Confira modelo, cor, volume ou código no anúncio. O preço do dia fica no Mercado Livre e pode variar.</p>
+      <h2>Perguntas frequentes</h2>
+      <div class="faq">${perguntas.map((q) => `<details><summary>${esc(q.pergunta)}</summary><p>${esc(q.resposta)}</p></details>`).join("")}</div>
+    </div>
+  </article>
+</div>
+<div class="barra-compra" aria-label="Comprar">
+  <span class="barra-compra-txt">Comparativo com links conferidos</span>
+  <a class="btn btn-prim" href="/produto/${esc(a.p.id)}/">Ver análises</a>
+</div>`,
+    jsonld: [
+      { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Início", item: `${config.siteUrl}/` },
+        { "@type": "ListItem", position: 2, name: "Mapa editorial", item: `${config.siteUrl}/mapa/` },
+        { "@type": "ListItem", position: 3, name: comp.titulo, item: `${config.siteUrl}/comparar/${comp.slug}/` },
+      ] },
+      { "@context": "https://schema.org", "@type": "ItemList", name: comp.titulo, itemListElement: [a, b].map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x.p.nome, url: `${config.siteUrl}/produto/${x.p.id}/` })) },
+      { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: perguntas.map((q) => ({ "@type": "Question", name: q.pergunta, acceptedAnswer: { "@type": "Answer", text: q.resposta } })) },
+    ],
+  };
+};
+
+export const paginaMapa = ({ config, hubs, comparativos, guias, produtos }) => ({
+  titulo: tituloUnico("Mapa editorial: guias e análises", "2026"),
+  descricao: descricaoUnica("Índice da Vitrine Achados com hubs, comparativos, guias de compra e análises de produto para navegar e rastrear o portal."),
+  conteudo: `${cabPagina({ titulo: "Mapa editorial", sub: "Categorias, guias, comparativos e análises em um só índice.", icn: "lupaCheck" })}
+<div class="container secao">
+  <nav class="trilha" aria-label="Trilha"><a href="/">Início</a> › <span>Mapa editorial</span></nav>
+  <section><h2>Hubs de categoria</h2><ul class="lista-mapa">${hubs.map((h) => `<li><a href="/hubs/${esc(h.slug)}/">${esc(h.nome)}</a></li>`).join("")}</ul></section>
+  <section><h2>Comparativos</h2><ul class="lista-mapa">${comparativos.map((c) => `<li><a href="/comparar/${esc(c.slug)}/">${esc(c.titulo)}</a></li>`).join("")}</ul></section>
+  <section><h2>Guias de compra</h2><ul class="lista-mapa">${guias.map((g) => `<li><a href="/guias/${esc(g.slug)}/">${esc(g.titulo)}</a></li>`).join("")}</ul></section>
+  <section><h2>Análises de produto</h2><ul class="lista-mapa">${produtos.map(({ p }) => `<li><a href="/produto/${esc(p.id)}/">${esc(nomeCurto(p))}</a></li>`).join("")}</ul></section>
+</div>`,
+  jsonld: [
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Início", item: `${config.siteUrl}/` },
+      { "@type": "ListItem", position: 2, name: "Mapa editorial", item: `${config.siteUrl}/mapa/` },
+    ] },
+  ],
 });
