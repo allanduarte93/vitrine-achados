@@ -10,7 +10,7 @@
 
 export const LOJAS = {
   amazon: { nome: "Amazon", rotuloBotao: "Ver preço na Amazon" },
-  mercadolivre: { nome: "Mercado Livre", rotuloBotao: "Ver preço no Mercado Livre" },
+  mercadolivre: { nome: "Mercado Livre", rotuloBotao: "Ver oferta no Mercado Livre" },
   shopee: { nome: "Shopee", rotuloBotao: "Ver preço na Shopee" },
 };
 

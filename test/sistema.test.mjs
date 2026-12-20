@@ -149,7 +149,8 @@ test("build: HTML indexável sem JS, só ofertas ativas, dados verdadeiros e sit
     assert.ok(ld.some((d) => d["@type"] === "BreadcrumbList"));
     const prod = ld.find((d) => d["@type"] === "Product");
     assert.ok(prod && prod.offers.every((o) => o.seller.name !== "Amazon"));
-    assert.doesNotMatch(p2, /aggregateRating|"Review"|ratingValue/);
+    assert.doesNotMatch(p2, /aggregateRating|ratingValue/);
+    assert.match(p2, /"@type":"Review"/);
 
     const p3 = ler("produto/produto-exemplo-03-marca-ficticia/index.html");
     assert.doesNotMatch(p3, /amazon\.com\.br\/dp\/B0SEMTAG/, "link sem tag não é publicado");
@@ -396,7 +397,7 @@ test("estrutura comercial com 30 produtos em 10 categorias", () => {
     const ofertas = p.split('id="ofertas"')[1].split("</section>")[0];
     assert.equal((ofertas.match(/data-oferta/g) || []).length, 3, "3 botões de loja");
     assert.match(ofertas, /Ver preço na Amazon<span class="sr"> \(abre em nova aba\)/);
-    assert.match(ofertas, /Ver preço no Mercado Livre<span class="sr"> \(abre em nova aba\)/);
+    assert.match(ofertas, /Ver oferta no Mercado Livre<span class="sr"> \(abre em nova aba\)/);
     assert.match(ofertas, /Ver preço na Shopee<span class="sr"> \(abre em nova aba\)/);
     assert.match(ofertas, /Você conclui a compra no site da Amazon/);
     assert.match(p, /Como Associado da Amazon/, "programa confirmado: declaração exibida");
@@ -531,7 +532,7 @@ test("vitrine publicada: guias só com produtos publicados, sem categorias vazia
   try {
     const r = build({ configPath: cfg, catalogoPath: "data/catalogo.json", saida: join(saida, "dist"), agora: new Date("2026-10-20T16:00:00-03:00") });
     const dist = join(saida, "dist");
-    const guias = JSON.parse(readFileSync("data/guias.json", "utf8")).guias;
+    const guias = [...JSON.parse(readFileSync("data/guias.json", "utf8")).guias, ...JSON.parse(readFileSync("data/paginas-seo.json", "utf8")).guias];
     const publicados = new Set(readdirSync(join(dist, "produto")));
     const esperados = guias.filter((g) => g.status === "aprovado" && g.produtos.some((id) => publicados.has(id)));
     assert.equal(r.guias, esperados.length, JSON.stringify(r.guiasRejeitados));
@@ -731,7 +732,7 @@ test("versão premium: publicidade visível, botão direto com loja identificada
     const urlsCatalogo = new Set(catalogo.produtos.flatMap((p) => p.ofertas.map((o) => o.url.replaceAll("&", "&amp;"))));
     const botoes = [...home.matchAll(/<a class="btn btn-prim btn-loja" href="([^"]+)" target="_blank" rel="([^"]+)"[^>]*data-loja="(\w+)">([^<]+)<span class="sr"> ([^<]+)<\/span>/g)];
     assert.ok(botoes.length > 0);
-    const rotulos = { amazon: "Ver preço na Amazon", mercadolivre: "Ver preço no Mercado Livre", shopee: "Ver preço na Shopee" };
+    const rotulos = { amazon: "Ver preço na Amazon", mercadolivre: "Ver oferta no Mercado Livre", shopee: "Ver preço na Shopee" };
     for (const [, url, rel, loja, texto, sr] of botoes) {
       assert.ok(urlsCatalogo.has(url), `botão usa o link de afiliado original: ${url}`);
       assert.match(rel, /sponsored/);
@@ -792,7 +793,7 @@ test("home: destaques do topo usam a URL de afiliado da oferta, sem preço, com 
   const html = cardDestaqueHome(p, [{ loja: "mercadolivre", url, estado: {} }], { slug: "guia-x" });
   assert.ok(html.includes(`href="${url}"`));
   assert.ok(html.includes('rel="sponsored nofollow noopener"'));
-  assert.ok(html.includes("Ver preço no Mercado Livre"));
+  assert.ok(html.includes("Ver oferta no Mercado Livre"));
   assert.ok(html.includes('href="/guias/guia-x/"'));
   assert.ok(!html.includes("Ponto 3"));
   assert.ok(!/R\$|desconto|OFF/i.test(html));
