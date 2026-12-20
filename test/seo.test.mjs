@@ -4,6 +4,7 @@ import { mkdtempSync, readFileSync, readdirSync, rmSync, existsSync } from "node
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { build } from "../src/build.mjs";
+import { ehMiniaturaMl } from "../src/lib/imagens.mjs";
 
 for (const v of ["SITE_URL", "AMAZON_TAG", "ENDPOINT_CLIQUES", "SOMENTE_CONFIRMADOS", "AMAZON_CREATORS_CREDENTIAL_ID", "AMAZON_CREATORS_CREDENTIAL_SECRET", "AMAZON_CREATORS_VERSION"]) delete process.env[v];
 
@@ -85,6 +86,59 @@ test("SEO público: fotos, links internos, meta, canonical, JSON-LD e sitemap", 
     assert.match(produto, /"@type":"Review"/);
     assert.doesNotMatch(produto, /aggregateRating|ratingValue/);
     void paginas;
+  } finally {
+    delete process.env.SOMENTE_CONFIRMADOS;
+    rmSync(saida, { recursive: true, force: true });
+  }
+});
+
+const hrefLojaSemTag = (href, amazonTag) => {
+  let u;
+  try {
+    u = new URL(href);
+  } catch {
+    return false;
+  }
+  const host = u.hostname.toLowerCase();
+  if (host === "meli.la" || host.endsWith(".meli.la") || host === "amzn.to" || host.endsWith(".amzn.to")) return false;
+  if (host === "amazon.com.br" || host.endsWith(".amazon.com.br")) return u.searchParams.get("tag") !== amazonTag;
+  if (host === "mercadolivre.com.br" || host.endsWith(".mercadolivre.com.br")) return !u.searchParams.get("matt_tool");
+  if (host === "mercadolivre.com" || host.endsWith(".mercadolivre.com")) return !u.pathname.startsWith("/sec/");
+  return false;
+};
+
+test("publicação: fotos HD do Mercado Livre e nenhum link de loja sem tag de afiliado", () => {
+  const saida = mkdtempSync(join(tmpdir(), "vitrine-hd-tag-"));
+  process.env.SOMENTE_CONFIRMADOS = "1";
+  try {
+    const config = JSON.parse(readFileSync("config.json", "utf8"));
+    const amazonTag = config.afiliados.amazonTag;
+    const catalogo = JSON.parse(readFileSync("data/catalogo.json", "utf8"));
+    const registro = JSON.parse(readFileSync("data/imagens.json", "utf8"));
+    for (const p of catalogo.produtos) {
+      if (p.imagem) assert.equal(ehMiniaturaMl(p.imagem), false, `${p.id}: catálogo com miniatura ${p.imagem}`);
+    }
+    for (const [id, e] of Object.entries(registro.produtos || {})) {
+      if (e.url) assert.equal(ehMiniaturaMl(e.url), false, `${id}: registro com miniatura ${e.url}`);
+    }
+
+    build({ catalogoPath: "data/catalogo.json", saida, agora: new Date("2026-12-20T12:00:00-03:00") });
+    const htmls = varrerHtml(saida);
+    for (const arquivo of htmls) {
+      const html = readFileSync(arquivo, "utf8");
+      const rel = arquivo.slice(saida.length).replace(/\\/g, "/");
+      for (const m of html.matchAll(/<(?:img|meta|link)[^>]+(?:src|content|href)="(https:[^"]+)"/g)) {
+        if (ehMiniaturaMl(m[1])) assert.fail(`${rel}: miniatura do Mercado Livre ${m[1]}`);
+      }
+      for (const m of html.matchAll(/href="(https:[^"]+)"/g)) {
+        const href = m[1].replaceAll("&amp;", "&");
+        assert.equal(hrefLojaSemTag(href, amazonTag), false, `${rel}: link de loja sem tag de afiliado ${href}`);
+      }
+    }
+
+    const home = readFileSync(join(saida, "index.html"), "utf8");
+    assert.doesNotMatch(home, /meli\.la\/2RNopbb/, "Olympikus Corre 4 sai do destaque da home enquanto o meli.la cai em /lists");
+    assert.match(home, /meli\.la\/1LQePYM/, "destaque da home usa o Olympikus Delta com link meli.la funcional");
   } finally {
     delete process.env.SOMENTE_CONFIRMADOS;
     rmSync(saida, { recursive: true, force: true });

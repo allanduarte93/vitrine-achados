@@ -336,6 +336,13 @@ test("CSS: .secao só define espaçamento vertical (não anula as margens do .co
   }
 });
 
+test("CSS: fotos de card e de produto usam object-fit contain, sem cortar o anúncio", () => {
+  const css = readFileSync("assets/style.css", "utf8");
+  assert.match(css, /\.card-img img\s*\{[^}]*object-fit:\s*contain/);
+  assert.match(css, /\.produto-img img\s*\{[^}]*object-fit:\s*contain/);
+  assert.match(css, /\.produto-img\s*\{[^}]*grid-template-rows:\s*minmax\(0,\s*1fr\)/);
+});
+
 test("verificador de links: aceita página de produto da loja certa e recusa busca, login e outro domínio", () => {
   assert.equal(classificar("amazon", "https://www.amazon.com.br/Produto-X/dp/B0ABCDEFGH?tag=x-20", 200).ok, true);
   assert.equal(classificar("amazon", "https://www.amazon.com.br/s?k=fone", 200).ok, false);
@@ -448,7 +455,7 @@ test("catálogo real do Cowork: ofertas preservadas, preço só dentro da valida
     }
     const idA17 = catalogo.produtos.find((p) => /Galaxy A17/.test(p.nome)).id;
     assert.equal(existsSync(join(saida, "produto", idA17, "index.html")), true, "Galaxy A17 com foto tem página");
-    assert.match(readFileSync(join(saida, "produto", idA17, "index.html"), "utf8"), /MLA96868779849_102025-R\.webp/);
+    assert.match(readFileSync(join(saida, "produto", idA17, "index.html"), "utf8"), /MLA96868779849_102025-F\.webp/);
     assert.ok(busca.some((p) => p.id === idA17 && p.imagem));
     assert.doesNotMatch(html, /R\$\s?1\.?349/, "preço antigo não confirmado não aparece");
     rmSync(saida, { recursive: true, force: true });

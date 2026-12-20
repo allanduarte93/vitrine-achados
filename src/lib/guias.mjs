@@ -76,7 +76,8 @@ export const avaliarGuias = (guias, { publicados, descricoes = [], agora = new D
     if (!isDate(g.atualizadoEm)) motivos.push("sem data de atualização");
     if (!g.fonteFatos && !(Array.isArray(g.fontes) && g.fontes.length)) motivos.push("sem origem dos fatos (fonteFatos ou fontes)");
     (Array.isArray(g.fontes) ? g.fontes : []).forEach((f) => {
-      if (!/^https:\/\//.test(f.url || "")) motivos.push(`fonte sem URL https: ${f.titulo || "?"}`);
+      if (!f?.titulo) motivos.push("fonte sem título");
+      if (f?.url && !/^https:\/\//.test(f.url)) motivos.push(`fonte sem URL https: ${f.titulo || "?"}`);
     });
     const proibidas = alegacoesProibidas(corpo + " " + (g.titulo || "") + " " + (g.resumo || ""));
     if (proibidas.length) motivos.push(`alegações proibidas: ${[...new Set(proibidas)].join(", ")}`);
